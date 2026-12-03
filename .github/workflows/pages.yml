@@ -1,0 +1,34 @@
+name: Publicar web
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - name: Bajar y descomprimir
+        run: |
+          mkdir -p _site
+          for n in 1 2 3; do
+            curl -fsSL -o p$n.zip "https://raw.githubusercontent.com/pixvaweb/invigala/main/invigala-parte-$n.zip"
+            unzip -o p$n.zip -d _site
+          done
+          grep -rl 'pixvaweb.github.io' _site | xargs sed -i 's#pixvaweb.github.io#pixva-desing.github.io#g'
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: d
+        uses: actions/deploy-pages@v4
