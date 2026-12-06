@@ -2,6 +2,7 @@ name: Publicar web
 on:
   push:
     branches: [main]
+    paths-ignore: ['contenido/publicado.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,16 +18,22 @@ jobs:
       name: github-pages
       url: ${{ steps.d.outputs.page_url }}
     steps:
-      - name: Bajar y descomprimir
+      - uses: actions/checkout@v4
+      - name: Armar el sitio
         run: |
           mkdir -p _site
-          for n in 1 2 3; do
-            curl -fsSL -o p$n.zip "https://raw.githubusercontent.com/pixvaweb/invigala/main/invigala-parte-$n.zip"
-            unzip -o p$n.zip -d _site
-          done
+          if [ -d sitio ]; then
+            cp -r sitio/. _site/
+          else
+            for n in 1 2 3; do
+              curl -fsSL -o p$n.zip "https://raw.githubusercontent.com/pixvaweb/invigala/main/invigala-parte-$n.zip"
+              unzip -o p$n.zip -d _site
+            done
+          fi
           grep -rl 'pixvaweb.github.io' _site | xargs -r sed -i 's#pixvaweb.github.io#pixva-desing.github.io#g'
+          grep -rl 'pixva-desing.github.io/invigala' _site | xargs -r sed -i 's#pixva-desing.github.io/invigala#pixva-desing.github.io/Invigala#g'
+          mkdir -p _site/contenido && cp -r contenido/historias contenido/posts _site/contenido/ 2>/dev/null || true
           touch _site/.nojekyll
-          grep -rl 'pixva-desing.github.io/invigala' _site | xargs sed -i 's#pixva-desing.github.io/invigala#pixva-desing.github.io/Invigala#g'
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,2084 @@
+[
+ {
+  "id": "2026-12-08_0900_c-xv-6m",
+  "cuando": "2026-12-08T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-xv-6m.mp4",
+  "que": "Consejo · xv 6m"
+ },
+ {
+  "id": "2026-12-08_1300_xv-valentina",
+  "cuando": "2026-12-08T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-valentina.mp4",
+  "que": "Diseño XV · Valentina"
+ },
+ {
+  "id": "2026-12-08_1700_o-vestido",
+  "cuando": "2026-12-08T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-vestido.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · vestido"
+ },
+ {
+  "id": "2026-12-08_1930_como-funciona",
+  "cuando": "2026-12-08T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/como-funciona/01.jpg",
+   "contenido/posts/como-funciona/02.jpg",
+   "contenido/posts/como-funciona/03.jpg",
+   "contenido/posts/como-funciona/04.jpg",
+   "contenido/posts/como-funciona/05.jpg",
+   "contenido/posts/como-funciona/06.jpg"
+  ],
+  "caption": "Así llega tu invitación: por WhatsApp, cerrada como un sobre. Un toque al sello y se abre con tu canción, tus fotos, la cuenta regresiva, el mapa con «Cómo llegar» y la confirmación por WhatsApp.\n\nEliges un diseño del catálogo y la adaptamos a tus colores, tus fotos y tus datos.\nPídela por WhatsApp 0424-164-6158 (link en la bio).\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "como funciona"
+ },
+ {
+  "id": "2026-12-08_2000_r-reserva-a",
+  "cuando": "2026-12-08T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-a.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2026-12-09_0900_c-errores",
+  "cuando": "2026-12-09T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-errores.mp4",
+  "que": "Consejo · errores"
+ },
+ {
+  "id": "2026-12-09_1300_boda-camila-sebastian",
+  "cuando": "2026-12-09T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-camila-sebastian.mp4",
+  "que": "Diseño Boda · Camila Sebastian"
+ },
+ {
+  "id": "2026-12-09_1700_q-rsvp",
+  "cuando": "2026-12-09T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-rsvp.mp4",
+  "que": "Mini quiz · rsvp"
+ },
+ {
+  "id": "2026-12-09_2000_elige-xv",
+  "cuando": "2026-12-09T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-xv.mp4",
+  "que": "Elige xv"
+ },
+ {
+  "id": "2026-12-10_0900_p-celeste",
+  "cuando": "2026-12-10T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-celeste.mp4",
+  "que": "Paleta del día · celeste"
+ },
+ {
+  "id": "2026-12-10_1300_xv-azul-marino",
+  "cuando": "2026-12-10T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-azul-marino.mp4",
+  "que": "Diseño XV · Azul Marino"
+ },
+ {
+  "id": "2026-12-10_1700_h-direccion",
+  "cuando": "2026-12-10T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-direccion.mp4",
+  "que": "Humor · direccion"
+ },
+ {
+  "id": "2026-12-10_1930_checklist-xv",
+  "cuando": "2026-12-10T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/checklist-xv/01.jpg",
+   "contenido/posts/checklist-xv/02.jpg",
+   "contenido/posts/checklist-xv/03.jpg",
+   "contenido/posts/checklist-xv/04.jpg",
+   "contenido/posts/checklist-xv/05.jpg",
+   "contenido/posts/checklist-xv/06.jpg"
+  ],
+  "caption": "Guárdalo para organizar tus XV mes a mes: salón, fotos, vestido, chambelanes, vals, invitación y confirmaciones. Envíaselo a tu mamá o a quien te esté ayudando.\n\n¿En qué mes vas tú? Cuéntame en los comentarios.\n\n#xvaños #quinceañera #invitacionesdigitales #invitacionesxv #misxv #venezuela",
+  "que": "checklist xv"
+ },
+ {
+  "id": "2026-12-10_2000_precio-a",
+  "cuando": "2026-12-10T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-a.mp4",
+  "que": "Precio 47$ y lo que incluye"
+ },
+ {
+  "id": "2026-12-11_0900_c-boda-12m",
+  "cuando": "2026-12-11T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-boda-12m.mp4",
+  "que": "Consejo · boda 12m"
+ },
+ {
+  "id": "2026-12-11_1300_boda-azul",
+  "cuando": "2026-12-11T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-azul.mp4",
+  "que": "Diseño Boda · Azul"
+ },
+ {
+  "id": "2026-12-11_1700_o-sobre-1",
+  "cuando": "2026-12-11T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-1.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 1"
+ },
+ {
+  "id": "2026-12-11_2000_como-pedir",
+  "cuando": "2026-12-11T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/como-pedir.mp4",
+  "que": "Como pedir"
+ },
+ {
+  "id": "2026-12-12_0900_s-vals",
+  "cuando": "2026-12-12T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/s-vals.mp4",
+  "que": "Canciones · vals"
+ },
+ {
+  "id": "2026-12-12_1300_xv-azul-rey",
+  "cuando": "2026-12-12T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-azul-rey.mp4",
+  "que": "Diseño XV · Azul Rey"
+ },
+ {
+  "id": "2026-12-12_1700_o-hora",
+  "cuando": "2026-12-12T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-hora.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · hora"
+ },
+ {
+  "id": "2026-12-12_2000_r-reserva-c",
+  "cuando": "2026-12-12T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-c.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2026-12-13_0900_c-vestimenta",
+  "cuando": "2026-12-13T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-vestimenta.mp4",
+  "que": "Consejo · vestimenta"
+ },
+ {
+  "id": "2026-12-13_1300_babyshower-isabella",
+  "cuando": "2026-12-13T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/babyshower-isabella.mp4",
+  "que": "Diseño Baby shower · Isabella"
+ },
+ {
+  "id": "2026-12-13_1700_q-etiqueta",
+  "cuando": "2026-12-13T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-etiqueta.mp4",
+  "que": "Mini quiz · etiqueta"
+ },
+ {
+  "id": "2026-12-13_1930_disenos-xv-1",
+  "cuando": "2026-12-13T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/disenos-xv-1/01.jpg",
+   "contenido/posts/disenos-xv-1/02.jpg",
+   "contenido/posts/disenos-xv-1/03.jpg",
+   "contenido/posts/disenos-xv-1/04.jpg",
+   "contenido/posts/disenos-xv-1/05.jpg",
+   "contenido/posts/disenos-xv-1/06.jpg"
+  ],
+  "caption": "Diseños de la semana para XV años: Esmeralda, Rose gold, Azul rey y Lila pastel. Cada uno se abre al tocar el sello y lo adaptamos a tus colores, tus fotos y tu fecha.\n\n¿Cuál es el tuyo? Escríbenos el nombre por WhatsApp 0424-164-6158.\n\n#xvaños #quinceañera #invitacionesdigitales #invitacionesxv #misxv #venezuela",
+  "que": "disenos xv 1"
+ },
+ {
+  "id": "2026-12-13_2000_elige-boda",
+  "cuando": "2026-12-13T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-boda.mp4",
+  "que": "Elige boda"
+ },
+ {
+  "id": "2026-12-14_0900_b-colores-xv",
+  "cuando": "2026-12-14T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/b-colores-xv.mp4",
+  "que": "Detrás de cámaras · colores xv"
+ },
+ {
+  "id": "2026-12-14_1300_xv-blanco-rosa",
+  "cuando": "2026-12-14T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-blanco-rosa.mp4",
+  "que": "Diseño XV · Blanco Rosa"
+ },
+ {
+  "id": "2026-12-14_1700_h-confirmaron",
+  "cuando": "2026-12-14T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-confirmaron.mp4",
+  "que": "Humor · confirmaron"
+ },
+ {
+  "id": "2026-12-14_2000_precio-b",
+  "cuando": "2026-12-14T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-b.mp4",
+  "que": "Precio 47$ (versión 2)"
+ },
+ {
+  "id": "2026-12-15_0900_c-whatsapp",
+  "cuando": "2026-12-15T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-whatsapp.mp4",
+  "que": "Consejo · whatsapp"
+ },
+ {
+  "id": "2026-12-15_1300_boda-azul-cielo",
+  "cuando": "2026-12-15T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-azul-cielo.mp4",
+  "que": "Diseño Boda · Azul Cielo"
+ },
+ {
+  "id": "2026-12-15_1700_o-lugar",
+  "cuando": "2026-12-15T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-lugar.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · lugar"
+ },
+ {
+  "id": "2026-12-15_1930_que-debe-llevar",
+  "cuando": "2026-12-15T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/que-debe-llevar/01.jpg",
+   "contenido/posts/que-debe-llevar/02.jpg",
+   "contenido/posts/que-debe-llevar/03.jpg",
+   "contenido/posts/que-debe-llevar/04.jpg",
+   "contenido/posts/que-debe-llevar/05.jpg",
+   "contenido/posts/que-debe-llevar/06.jpg"
+  ],
+  "caption": "Guárdalo para cuando hagas tu invitación. Dirección con mapa, código de vestimenta, confirmación y regalos: si falta uno, empiezan las preguntas por WhatsApp a última hora.\n\nLas invitaciones de Invigala ya lo traen todo. ¿Cuál se te habría olvidado? Te leo en los comentarios.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "que debe llevar"
+ },
+ {
+  "id": "2026-12-15_2000_faq-1",
+  "cuando": "2026-12-15T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/faq-1.mp4",
+  "que": "Faq 1"
+ },
+ {
+  "id": "2026-12-16_0900_f-xv",
+  "cuando": "2026-12-16T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/f-xv.mp4",
+  "que": "Frases · xv"
+ },
+ {
+  "id": "2026-12-16_1300_xv-celeste",
+  "cuando": "2026-12-16T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-celeste.mp4",
+  "que": "Diseño XV · Celeste"
+ },
+ {
+  "id": "2026-12-16_1700_o-sobre-2",
+  "cuando": "2026-12-16T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-2.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 2"
+ },
+ {
+  "id": "2026-12-16_2000_r-reserva-b",
+  "cuando": "2026-12-16T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-b.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2026-12-17_0900_c-regalos",
+  "cuando": "2026-12-17T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-regalos.mp4",
+  "que": "Consejo · regalos"
+ },
+ {
+  "id": "2026-12-17_1300_babyshower-luna",
+  "cuando": "2026-12-17T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/babyshower-luna.mp4",
+  "que": "Diseño Baby shower · Luna"
+ },
+ {
+  "id": "2026-12-17_1700_q-boda",
+  "cuando": "2026-12-17T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-boda.mp4",
+  "que": "Mini quiz · boda"
+ },
+ {
+  "id": "2026-12-17_1930_disenos-boda-1",
+  "cuando": "2026-12-17T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/disenos-boda-1/01.jpg",
+   "contenido/posts/disenos-boda-1/02.jpg",
+   "contenido/posts/disenos-boda-1/03.jpg",
+   "contenido/posts/disenos-boda-1/04.jpg",
+   "contenido/posts/disenos-boda-1/05.jpg",
+   "contenido/posts/disenos-boda-1/06.jpg"
+  ],
+  "caption": "Diseños de la semana para bodas: Esmeralda, Champán, Vino y Azul cielo. Lleva sus fotos de la pedida, su historia, el mapa y la confirmación.\n\n¿Cuál va con su boda? Escríbenos por WhatsApp 0424-164-6158.\n\n#bodasvenezuela #novias2027 #invitacionesdeboda #invitacionesdigitales #bodas2027 #venezuela",
+  "que": "disenos boda 1"
+ },
+ {
+  "id": "2026-12-17_2000_que-incluye",
+  "cuando": "2026-12-17T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/que-incluye.mp4",
+  "que": "Que incluye"
+ },
+ {
+  "id": "2026-12-18_0900_c-xv-3m",
+  "cuando": "2026-12-18T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-xv-3m.mp4",
+  "que": "Consejo · xv 3m"
+ },
+ {
+  "id": "2026-12-18_1300_xv-champan",
+  "cuando": "2026-12-18T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-champan.mp4",
+  "que": "Diseño XV · Champan"
+ },
+ {
+  "id": "2026-12-18_1700_h-vestimenta",
+  "cuando": "2026-12-18T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-vestimenta.mp4",
+  "que": "Humor · vestimenta"
+ },
+ {
+  "id": "2026-12-18_2000_formas-pago",
+  "cuando": "2026-12-18T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/formas-pago.mp4",
+  "que": "Formas de pago y reserva con 50%"
+ },
+ {
+  "id": "2026-12-19_0900_p-terracota",
+  "cuando": "2026-12-19T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-terracota.mp4",
+  "que": "Paleta del día · terracota"
+ },
+ {
+  "id": "2026-12-19_1300_boda-azul-marino",
+  "cuando": "2026-12-19T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-azul-marino.mp4",
+  "que": "Diseño Boda · Azul Marino"
+ },
+ {
+  "id": "2026-12-19_1700_o-comida",
+  "cuando": "2026-12-19T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-comida.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · comida"
+ },
+ {
+  "id": "2026-12-19_2000_elige-otros",
+  "cuando": "2026-12-19T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-otros.mp4",
+  "que": "Elige otros"
+ },
+ {
+  "id": "2026-12-20_0900_c-confirmar",
+  "cuando": "2026-12-20T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-confirmar.mp4",
+  "que": "Consejo · confirmar"
+ },
+ {
+  "id": "2026-12-20_1300_xv-coral",
+  "cuando": "2026-12-20T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-coral.mp4",
+  "que": "Diseño XV · Coral"
+ },
+ {
+  "id": "2026-12-20_1700_o-musica",
+  "cuando": "2026-12-20T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-musica.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · musica"
+ },
+ {
+  "id": "2026-12-20_1930_paletas-xv-1",
+  "cuando": "2026-12-20T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/paletas-xv-1/01.jpg",
+   "contenido/posts/paletas-xv-1/02.jpg",
+   "contenido/posts/paletas-xv-1/03.jpg",
+   "contenido/posts/paletas-xv-1/04.jpg",
+   "contenido/posts/paletas-xv-1/05.jpg",
+   "contenido/posts/paletas-xv-1/06.jpg"
+  ],
+  "caption": "Róbate estas paletas para tus XV: Rosa palo, Azul marino, Dorado y Morado, cada una con su invitación a juego. Guárdalo para cuando elijas los colores de tu fiesta.\n\n¿Cuál es la tuya? Te leo en los comentarios.\n\n#xvaños #quinceañera #invitacionesdigitales #invitacionesxv #misxv #venezuela",
+  "que": "paletas xv 1"
+ },
+ {
+  "id": "2026-12-20_2000_r-reserva-a",
+  "cuando": "2026-12-20T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-a.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2026-12-21_0900_c-recuerdos",
+  "cuando": "2026-12-21T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-recuerdos.mp4",
+  "que": "Consejo · recuerdos"
+ },
+ {
+  "id": "2026-12-21_1300_babyshower-menta",
+  "cuando": "2026-12-21T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/babyshower-menta.mp4",
+  "que": "Diseño Baby shower · Menta"
+ },
+ {
+  "id": "2026-12-21_1700_q-savedate",
+  "cuando": "2026-12-21T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-savedate.mp4",
+  "que": "Mini quiz · savedate"
+ },
+ {
+  "id": "2026-12-21_2000_faq-2",
+  "cuando": "2026-12-21T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/faq-2.mp4",
+  "que": "Faq 2"
+ },
+ {
+  "id": "2026-12-22_0900_b-proceso",
+  "cuando": "2026-12-22T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/b-proceso.mp4",
+  "que": "Detrás de cámaras · proceso"
+ },
+ {
+  "id": "2026-12-22_1300_xv-dorado",
+  "cuando": "2026-12-22T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-dorado.mp4",
+  "que": "Diseño XV · Dorado"
+ },
+ {
+  "id": "2026-12-22_1700_h-reimprimir",
+  "cuando": "2026-12-22T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-reimprimir.mp4",
+  "que": "Humor · reimprimir"
+ },
+ {
+  "id": "2026-12-22_1930_precios-1",
+  "cuando": "2026-12-22T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/precios-1/01.jpg",
+   "contenido/posts/precios-1/02.jpg",
+   "contenido/posts/precios-1/03.jpg",
+   "contenido/posts/precios-1/04.jpg",
+   "contenido/posts/precios-1/05.jpg",
+   "contenido/posts/precios-1/06.jpg",
+   "contenido/posts/precios-1/07.jpg"
+  ],
+  "caption": "¿Cuánto cuesta tu invitación web? 47$, con todo incluido:\n\n✦ Sobre que se abre al tocar el sello\n✦ Tu canción\n✦ Tus fotos en carrusel\n✦ Cuenta regresiva\n✦ Mapa con «Cómo llegar»\n✦ Código de vestimenta\n✦ Confirmación por WhatsApp\n✦ 2 rondas de cambios\n✦ Activa hasta 15 días después del evento\n\nReservas con el 50% y el resto al terminar: Pago Móvil, Zelle, Binance (USDT) o efectivo en dólares.\nPídela por WhatsApp 0424-164-6158.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "precios 1"
+ },
+ {
+  "id": "2026-12-22_2000_precio-a",
+  "cuando": "2026-12-22T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-a.mp4",
+  "que": "Precio 47$ y lo que incluye"
+ },
+ {
+  "id": "2026-12-23_0900_c-crono-xv",
+  "cuando": "2026-12-23T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-crono-xv.mp4",
+  "que": "Consejo · crono xv"
+ },
+ {
+  "id": "2026-12-23_1300_boda-blanco-oro",
+  "cuando": "2026-12-23T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-blanco-oro.mp4",
+  "que": "Diseño Boda · Blanco oro"
+ },
+ {
+  "id": "2026-12-23_1700_o-sobre-3",
+  "cuando": "2026-12-23T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-3.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 3"
+ },
+ {
+  "id": "2026-12-23_2000_web-vs-impresa",
+  "cuando": "2026-12-23T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/web-vs-impresa.mp4",
+  "que": "Web vs impresa"
+ },
+ {
+  "id": "2026-12-24_0900_s-entrada",
+  "cuando": "2026-12-24T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/s-entrada.mp4",
+  "que": "Canciones · entrada"
+ },
+ {
+  "id": "2026-12-24_1300_xv-durazno",
+  "cuando": "2026-12-24T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-durazno.mp4",
+  "que": "Diseño XV · Durazno"
+ },
+ {
+  "id": "2026-12-24_1700_navidad",
+  "cuando": "2026-12-24T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/navidad.mp4",
+  "que": "Feliz Navidad"
+ },
+ {
+  "id": "2026-12-24_1930_errores",
+  "cuando": "2026-12-24T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/errores/01.jpg",
+   "contenido/posts/errores/02.jpg",
+   "contenido/posts/errores/03.jpg",
+   "contenido/posts/errores/04.jpg",
+   "contenido/posts/errores/05.jpg",
+   "contenido/posts/errores/06.jpg"
+  ],
+  "caption": "Guárdalo antes de mandar tu invitación: sin mapa, sin fecha para confirmar, sin código de vestimenta o enviada tarde. ¿Cuál has visto más? Te leo.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "errores"
+ },
+ {
+  "id": "2026-12-24_2000_r-reserva-c",
+  "cuando": "2026-12-24T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-c.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2026-12-25_0900_navidad",
+  "cuando": "2026-12-25T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/navidad.mp4",
+  "que": "Feliz Navidad"
+ },
+ {
+  "id": "2026-12-25_1300_babyshower-regalo",
+  "cuando": "2026-12-25T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/babyshower-regalo.mp4",
+  "que": "Diseño Baby shower · Regalo"
+ },
+ {
+  "id": "2026-12-25_1700_o-torta",
+  "cuando": "2026-12-25T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-torta.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · torta"
+ },
+ {
+  "id": "2026-12-25_2000_separa-fecha",
+  "cuando": "2026-12-25T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/separa-fecha.mp4",
+  "que": "Separa fecha"
+ },
+ {
+  "id": "2026-12-26_0900_c-salon",
+  "cuando": "2026-12-26T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-salon.mp4",
+  "que": "Consejo · salon"
+ },
+ {
+  "id": "2026-12-26_1300_xv-esmeralda",
+  "cuando": "2026-12-26T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-esmeralda.mp4",
+  "que": "Diseño XV · Esmeralda"
+ },
+ {
+  "id": "2026-12-26_1700_q-lluvia",
+  "cuando": "2026-12-26T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-lluvia.mp4",
+  "que": "Mini quiz · lluvia"
+ },
+ {
+  "id": "2026-12-26_2000_precio-b",
+  "cuando": "2026-12-26T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-b.mp4",
+  "que": "Precio 47$ (versión 2)"
+ },
+ {
+  "id": "2026-12-27_0900_p-tiffany",
+  "cuando": "2026-12-27T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-tiffany.mp4",
+  "que": "Paleta del día · tiffany"
+ },
+ {
+  "id": "2026-12-27_1300_boda-blanco-salvia",
+  "cuando": "2026-12-27T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-blanco-salvia.mp4",
+  "que": "Diseño Boda · Blanco Salvia"
+ },
+ {
+  "id": "2026-12-27_1700_h-perdida",
+  "cuando": "2026-12-27T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-perdida.mp4",
+  "que": "Humor · perdida"
+ },
+ {
+  "id": "2026-12-27_1930_disenos-bautizo-baby",
+  "cuando": "2026-12-27T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/disenos-bautizo-baby/01.jpg",
+   "contenido/posts/disenos-bautizo-baby/02.jpg",
+   "contenido/posts/disenos-bautizo-baby/03.jpg",
+   "contenido/posts/disenos-bautizo-baby/04.jpg",
+   "contenido/posts/disenos-bautizo-baby/05.jpg",
+   "contenido/posts/disenos-bautizo-baby/06.jpg"
+  ],
+  "caption": "Diseños para bautizo y baby shower: Celeste, Pergamino, Luna y Regalo. Con las fotos del bebé, la cuenta regresiva y la confirmación por WhatsApp.\n\nPídela por WhatsApp 0424-164-6158.\n\n#bautizo #babyshower #invitacionesdigitales #invitacionbautizo #invitacionbabyshower #venezuela",
+  "que": "disenos bautizo baby"
+ },
+ {
+  "id": "2026-12-27_2000_cuando-mandar",
+  "cuando": "2026-12-27T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/cuando-mandar.mp4",
+  "que": "Cuando mandar"
+ },
+ {
+  "id": "2026-12-28_0900_c-boda-6m",
+  "cuando": "2026-12-28T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-boda-6m.mp4",
+  "que": "Consejo · boda 6m"
+ },
+ {
+  "id": "2026-12-28_1300_xv-fucsia",
+  "cuando": "2026-12-28T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-fucsia.mp4",
+  "que": "Diseño XV · Fucsia"
+ },
+ {
+  "id": "2026-12-28_1700_o-tamano",
+  "cuando": "2026-12-28T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-tamano.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · tamano"
+ },
+ {
+  "id": "2026-12-28_2000_r-reserva-b",
+  "cuando": "2026-12-28T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-b.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2026-12-29_0900_c-horaloca",
+  "cuando": "2026-12-29T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-horaloca.mp4",
+  "que": "Consejo · horaloca"
+ },
+ {
+  "id": "2026-12-29_1300_bautizo-celeste",
+  "cuando": "2026-12-29T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/bautizo-celeste.mp4",
+  "que": "Diseño Bautizo · Celeste"
+ },
+ {
+  "id": "2026-12-29_1700_o-entrada",
+  "cuando": "2026-12-29T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-entrada.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · entrada"
+ },
+ {
+  "id": "2026-12-29_1930_frases-xv",
+  "cuando": "2026-12-29T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/frases-xv/01.jpg",
+   "contenido/posts/frases-xv/02.jpg",
+   "contenido/posts/frases-xv/03.jpg",
+   "contenido/posts/frases-xv/04.jpg",
+   "contenido/posts/frases-xv/05.jpg"
+  ],
+  "caption": "Guarda estas frases para tu invitación de XV. ¿Cuál te gusta más: la 1, la 2 o la 3? Dímelo en los comentarios.\n\n#xvaños #quinceañera #invitacionesdigitales #invitacionesxv #misxv #venezuela",
+  "que": "frases xv"
+ },
+ {
+  "id": "2026-12-29_2000_elige-xv",
+  "cuando": "2026-12-29T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-xv.mp4",
+  "que": "Elige xv"
+ },
+ {
+  "id": "2026-12-30_0900_c-savedate",
+  "cuando": "2026-12-30T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-savedate.mp4",
+  "que": "Consejo · savedate"
+ },
+ {
+  "id": "2026-12-30_1300_xv-gala",
+  "cuando": "2026-12-30T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-gala.mp4",
+  "que": "Diseño XV · Gala"
+ },
+ {
+  "id": "2026-12-30_1700_o-sobre-4",
+  "cuando": "2026-12-30T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-4.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 4"
+ },
+ {
+  "id": "2026-12-30_2000_formas-pago",
+  "cuando": "2026-12-30T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/formas-pago.mp4",
+  "que": "Formas de pago y reserva con 50%"
+ },
+ {
+  "id": "2026-12-31_0900_f-boda",
+  "cuando": "2026-12-31T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/f-boda.mp4",
+  "que": "Frases · boda"
+ },
+ {
+  "id": "2026-12-31_1300_boda-champan",
+  "cuando": "2026-12-31T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-champan.mp4",
+  "que": "Diseño Boda · Champan"
+ },
+ {
+  "id": "2026-12-31_1700_anio-nuevo",
+  "cuando": "2026-12-31T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/anio-nuevo.mp4",
+  "que": "Feliz 2027"
+ },
+ {
+  "id": "2026-12-31_1930_temporada-2027",
+  "cuando": "2026-12-31T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/temporada-2027/01.jpg",
+   "contenido/posts/temporada-2027/02.jpg",
+   "contenido/posts/temporada-2027/03.jpg",
+   "contenido/posts/temporada-2027/04.jpg",
+   "contenido/posts/temporada-2027/05.jpg",
+   "contenido/posts/temporada-2027/06.jpg"
+  ],
+  "caption": "2027 es el año de tus XV, de tu boda, del bautizo o del baby shower. Y todo empieza con la invitación.\n\nSepara tu fecha: escríbenos por WhatsApp 0424-164-6158 y empezamos con la tuya.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "temporada 2027"
+ },
+ {
+  "id": "2026-12-31_2000_como-pedir",
+  "cuando": "2026-12-31T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/como-pedir.mp4",
+  "que": "Como pedir"
+ },
+ {
+  "id": "2027-01-01_0900_anio-nuevo",
+  "cuando": "2027-01-01T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/anio-nuevo.mp4",
+  "que": "Feliz 2027"
+ },
+ {
+  "id": "2027-01-01_1300_xv-lila",
+  "cuando": "2027-01-01T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-lila.mp4",
+  "que": "Diseño XV · Lila"
+ },
+ {
+  "id": "2027-01-01_1700_c-propositos",
+  "cuando": "2027-01-01T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-propositos.mp4",
+  "que": "Consejo · propositos"
+ },
+ {
+  "id": "2027-01-01_2000_r-reserva-a",
+  "cuando": "2027-01-01T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-a.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-02_0900_c-propositos",
+  "cuando": "2027-01-02T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-propositos.mp4",
+  "que": "Consejo · propositos"
+ },
+ {
+  "id": "2027-01-02_1300_bautizo-cielo",
+  "cuando": "2027-01-02T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/bautizo-cielo.mp4",
+  "que": "Diseño Bautizo · Cielo"
+ },
+ {
+  "id": "2027-01-02_1700_o-vestido",
+  "cuando": "2027-01-02T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-vestido.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · vestido"
+ },
+ {
+  "id": "2027-01-02_2000_elige-boda",
+  "cuando": "2027-01-02T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-boda.mp4",
+  "que": "Elige boda"
+ },
+ {
+  "id": "2027-01-03_0900_c-dulces",
+  "cuando": "2027-01-03T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-dulces.mp4",
+  "que": "Consejo · dulces"
+ },
+ {
+  "id": "2027-01-03_1300_xv-lila-pastel",
+  "cuando": "2027-01-03T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-lila-pastel.mp4",
+  "que": "Diseño XV · Lila Pastel"
+ },
+ {
+  "id": "2027-01-03_1700_q-rsvp",
+  "cuando": "2027-01-03T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-rsvp.mp4",
+  "que": "Mini quiz · rsvp"
+ },
+ {
+  "id": "2027-01-03_1930_checklist-boda",
+  "cuando": "2027-01-03T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/checklist-boda/01.jpg",
+   "contenido/posts/checklist-boda/02.jpg",
+   "contenido/posts/checklist-boda/03.jpg",
+   "contenido/posts/checklist-boda/04.jpg",
+   "contenido/posts/checklist-boda/05.jpg",
+   "contenido/posts/checklist-boda/06.jpg"
+  ],
+  "caption": "Guárdalo y compártelo con tu pareja: todo lo que hay que hacer desde el sí hasta el gran día, en orden y sin estrés.\n\n¿Cuánto les falta para la boda? Te leo en los comentarios.\n\n#bodasvenezuela #novias2027 #invitacionesdeboda #invitacionesdigitales #bodas2027 #venezuela",
+  "que": "checklist boda"
+ },
+ {
+  "id": "2027-01-03_2000_precio-a",
+  "cuando": "2027-01-03T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-a.mp4",
+  "que": "Precio 47$ y lo que incluye"
+ },
+ {
+  "id": "2027-01-04_0900_p-lavanda",
+  "cuando": "2027-01-04T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-lavanda.mp4",
+  "que": "Paleta del día · lavanda"
+ },
+ {
+  "id": "2027-01-04_1300_boda-chocolate",
+  "cuando": "2027-01-04T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-chocolate.mp4",
+  "que": "Diseño Boda · Chocolate"
+ },
+ {
+  "id": "2027-01-04_1700_h-direccion",
+  "cuando": "2027-01-04T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-direccion.mp4",
+  "que": "Humor · direccion"
+ },
+ {
+  "id": "2027-01-04_2000_faq-1",
+  "cuando": "2027-01-04T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/faq-1.mp4",
+  "que": "Faq 1"
+ },
+ {
+  "id": "2027-01-05_0900_c-xv-1m",
+  "cuando": "2027-01-05T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-xv-1m.mp4",
+  "que": "Consejo · xv 1m"
+ },
+ {
+  "id": "2027-01-05_1300_xv-menta",
+  "cuando": "2027-01-05T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-menta.mp4",
+  "que": "Diseño XV · Menta"
+ },
+ {
+  "id": "2027-01-05_1700_o-sobre-1",
+  "cuando": "2027-01-05T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-1.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 1"
+ },
+ {
+  "id": "2027-01-05_1930_paletas-boda-1",
+  "cuando": "2027-01-05T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/paletas-boda-1/01.jpg",
+   "contenido/posts/paletas-boda-1/02.jpg",
+   "contenido/posts/paletas-boda-1/03.jpg",
+   "contenido/posts/paletas-boda-1/04.jpg",
+   "contenido/posts/paletas-boda-1/05.jpg",
+   "contenido/posts/paletas-boda-1/06.jpg"
+  ],
+  "caption": "Paletas para tu boda: Verde oliva, Azul marino, Rosa empolvado y Chocolate, con su invitación a juego. Guárdalo para tu tablero de ideas.\n\n¿Cuál elegirías? Cuéntamelo en los comentarios.\n\n#bodasvenezuela #novias2027 #invitacionesdeboda #invitacionesdigitales #bodas2027 #venezuela",
+  "que": "paletas boda 1"
+ },
+ {
+  "id": "2027-01-05_2000_r-reserva-c",
+  "cuando": "2027-01-05T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-c.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-06_0900_c-presupuesto",
+  "cuando": "2027-01-06T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-presupuesto.mp4",
+  "que": "Consejo · presupuesto"
+ },
+ {
+  "id": "2027-01-06_1300_bautizo-emiliano",
+  "cuando": "2027-01-06T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/bautizo-emiliano.mp4",
+  "que": "Diseño Bautizo · Emiliano"
+ },
+ {
+  "id": "2027-01-06_1700_o-hora",
+  "cuando": "2027-01-06T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-hora.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · hora"
+ },
+ {
+  "id": "2027-01-06_2000_que-incluye",
+  "cuando": "2027-01-06T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/que-incluye.mp4",
+  "que": "Que incluye"
+ },
+ {
+  "id": "2027-01-07_0900_b-colores-boda",
+  "cuando": "2027-01-07T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/b-colores-boda.mp4",
+  "que": "Detrás de cámaras · colores boda"
+ },
+ {
+  "id": "2027-01-07_1300_xv-morado",
+  "cuando": "2027-01-07T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-morado.mp4",
+  "que": "Diseño XV · Morado"
+ },
+ {
+  "id": "2027-01-07_1700_q-etiqueta",
+  "cuando": "2027-01-07T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-etiqueta.mp4",
+  "que": "Mini quiz · etiqueta"
+ },
+ {
+  "id": "2027-01-07_1930_disenos-xv-2",
+  "cuando": "2027-01-07T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/disenos-xv-2/01.jpg",
+   "contenido/posts/disenos-xv-2/02.jpg",
+   "contenido/posts/disenos-xv-2/03.jpg",
+   "contenido/posts/disenos-xv-2/04.jpg",
+   "contenido/posts/disenos-xv-2/05.jpg",
+   "contenido/posts/disenos-xv-2/06.jpg"
+  ],
+  "caption": "Más diseños para tus XV: Negro y oro, Tiffany, Fucsia y Celeste. Tu canción suena al abrirla y tus invitados confirman por WhatsApp.\n\nGuárdalo y escríbenos el nombre del que te guste: 0424-164-6158.\n\n#xvaños #quinceañera #invitacionesdigitales #invitacionesxv #misxv #venezuela",
+  "que": "disenos xv 2"
+ },
+ {
+  "id": "2027-01-07_2000_precio-b",
+  "cuando": "2027-01-07T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-b.mp4",
+  "que": "Precio 47$ (versión 2)"
+ },
+ {
+  "id": "2027-01-08_0900_c-chambelanes",
+  "cuando": "2027-01-08T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-chambelanes.mp4",
+  "que": "Consejo · chambelanes"
+ },
+ {
+  "id": "2027-01-08_1300_boda-coral",
+  "cuando": "2027-01-08T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-coral.mp4",
+  "que": "Diseño Boda · Coral"
+ },
+ {
+  "id": "2027-01-08_1700_h-confirmaron",
+  "cuando": "2027-01-08T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-confirmaron.mp4",
+  "que": "Humor · confirmaron"
+ },
+ {
+  "id": "2027-01-08_2000_elige-otros",
+  "cuando": "2027-01-08T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-otros.mp4",
+  "que": "Elige otros"
+ },
+ {
+  "id": "2027-01-09_0900_s-papa",
+  "cuando": "2027-01-09T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/s-papa.mp4",
+  "que": "Canciones · papa"
+ },
+ {
+  "id": "2027-01-09_1300_xv-negro-oro",
+  "cuando": "2027-01-09T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-negro-oro.mp4",
+  "que": "Diseño XV · Negro oro"
+ },
+ {
+  "id": "2027-01-09_1700_o-lugar",
+  "cuando": "2027-01-09T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-lugar.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · lugar"
+ },
+ {
+  "id": "2027-01-09_2000_r-reserva-b",
+  "cuando": "2027-01-09T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-b.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-10_0900_c-crono-boda",
+  "cuando": "2027-01-10T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-crono-boda.mp4",
+  "que": "Consejo · crono boda"
+ },
+ {
+  "id": "2027-01-10_1300_bautizo-pergamino",
+  "cuando": "2027-01-10T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/bautizo-pergamino.mp4",
+  "que": "Diseño Bautizo · Pergamino"
+ },
+ {
+  "id": "2027-01-10_1700_o-sobre-2",
+  "cuando": "2027-01-10T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-2.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 2"
+ },
+ {
+  "id": "2027-01-10_1930_web-vs-impresa",
+  "cuando": "2027-01-10T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/web-vs-impresa/01.jpg",
+   "contenido/posts/web-vs-impresa/02.jpg",
+   "contenido/posts/web-vs-impresa/03.jpg",
+   "contenido/posts/web-vs-impresa/04.jpg",
+   "contenido/posts/web-vs-impresa/05.jpg",
+   "contenido/posts/web-vs-impresa/06.jpg"
+  ],
+  "caption": "¿Web o impresa? La invitación web llega al instante por WhatsApp, abre el mapa con un toque, te manda las confirmaciones y suena con tu canción.\n\n¿Cuál elegirías para tu fiesta? Te leo en los comentarios.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "web vs impresa"
+ },
+ {
+  "id": "2027-01-10_2000_faq-2",
+  "cuando": "2027-01-10T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/faq-2.mp4",
+  "que": "Faq 2"
+ },
+ {
+  "id": "2027-01-11_0900_c-fotos",
+  "cuando": "2027-01-11T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-fotos.mp4",
+  "que": "Consejo · fotos"
+ },
+ {
+  "id": "2027-01-11_1300_xv-plata",
+  "cuando": "2027-01-11T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-plata.mp4",
+  "que": "Diseño XV · Plata"
+ },
+ {
+  "id": "2027-01-11_1700_q-boda",
+  "cuando": "2027-01-11T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-boda.mp4",
+  "que": "Mini quiz · boda"
+ },
+ {
+  "id": "2027-01-11_2000_formas-pago",
+  "cuando": "2027-01-11T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/formas-pago.mp4",
+  "que": "Formas de pago y reserva con 50%"
+ },
+ {
+  "id": "2027-01-12_0900_p-esmeralda",
+  "cuando": "2027-01-12T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-esmeralda.mp4",
+  "que": "Paleta del día · esmeralda"
+ },
+ {
+  "id": "2027-01-12_1300_boda-durazno",
+  "cuando": "2027-01-12T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-durazno.mp4",
+  "que": "Diseño Boda · Durazno"
+ },
+ {
+  "id": "2027-01-12_1700_h-vestimenta",
+  "cuando": "2027-01-12T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-vestimenta.mp4",
+  "que": "Humor · vestimenta"
+ },
+ {
+  "id": "2027-01-12_1930_cronograma-xv",
+  "cuando": "2027-01-12T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/cronograma-xv/01.jpg",
+   "contenido/posts/cronograma-xv/02.jpg",
+   "contenido/posts/cronograma-xv/03.jpg",
+   "contenido/posts/cronograma-xv/04.jpg",
+   "contenido/posts/cronograma-xv/05.jpg",
+   "contenido/posts/cronograma-xv/06.jpg"
+  ],
+  "caption": "Guárdalo: el orden de la noche de tus XV, de la recepción a la hora loca. ¿Qué momento esperas más? Cuéntame.\n\n#xvaños #quinceañera #invitacionesdigitales #invitacionesxv #misxv #venezuela",
+  "que": "cronograma xv"
+ },
+ {
+  "id": "2027-01-12_2000_web-vs-impresa",
+  "cuando": "2027-01-12T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/web-vs-impresa.mp4",
+  "que": "Web vs impresa"
+ },
+ {
+  "id": "2027-01-13_0900_c-babyjuegos",
+  "cuando": "2027-01-13T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-babyjuegos.mp4",
+  "que": "Consejo · babyjuegos"
+ },
+ {
+  "id": "2027-01-13_1300_xv-rojo",
+  "cuando": "2027-01-13T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-rojo.mp4",
+  "que": "Diseño XV · Rojo"
+ },
+ {
+  "id": "2027-01-13_1700_o-comida",
+  "cuando": "2027-01-13T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-comida.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · comida"
+ },
+ {
+  "id": "2027-01-13_2000_r-reserva-a",
+  "cuando": "2027-01-13T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-a.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-14_0900_f-bautizo",
+  "cuando": "2027-01-14T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/f-bautizo.mp4",
+  "que": "Frases · bautizo"
+ },
+ {
+  "id": "2027-01-14_1300_cumple-brindis",
+  "cuando": "2027-01-14T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/cumple-brindis.mp4",
+  "que": "Diseño Cumpleaños · Brindis"
+ },
+ {
+  "id": "2027-01-14_1700_o-musica",
+  "cuando": "2027-01-14T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-musica.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · musica"
+ },
+ {
+  "id": "2027-01-14_1930_disenos-boda-2",
+  "cuando": "2027-01-14T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/disenos-boda-2/01.jpg",
+   "contenido/posts/disenos-boda-2/02.jpg",
+   "contenido/posts/disenos-boda-2/03.jpg",
+   "contenido/posts/disenos-boda-2/04.jpg",
+   "contenido/posts/disenos-boda-2/05.jpg",
+   "contenido/posts/disenos-boda-2/06.jpg"
+  ],
+  "caption": "Más diseños para su boda: Terracota, Lavanda, Negro y oro, y Salvia y oro. La adaptamos a la paleta de su fiesta.\n\nEscríbenos el nombre del diseño por WhatsApp 0424-164-6158.\n\n#bodasvenezuela #novias2027 #invitacionesdeboda #invitacionesdigitales #bodas2027 #venezuela",
+  "que": "disenos boda 2"
+ },
+ {
+  "id": "2027-01-14_2000_separa-fecha",
+  "cuando": "2027-01-14T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/separa-fecha.mp4",
+  "que": "Separa fecha"
+ },
+ {
+  "id": "2027-01-15_0900_c-bautizo",
+  "cuando": "2027-01-15T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-bautizo.mp4",
+  "que": "Consejo · bautizo"
+ },
+ {
+  "id": "2027-01-15_1300_xv-rosa",
+  "cuando": "2027-01-15T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-rosa.mp4",
+  "que": "Diseño XV · Rosa"
+ },
+ {
+  "id": "2027-01-15_1700_q-savedate",
+  "cuando": "2027-01-15T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-savedate.mp4",
+  "que": "Mini quiz · savedate"
+ },
+ {
+  "id": "2027-01-15_2000_precio-a",
+  "cuando": "2027-01-15T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-a.mp4",
+  "que": "Precio 47$ y lo que incluye"
+ },
+ {
+  "id": "2027-01-16_0900_c-boda-2m",
+  "cuando": "2027-01-16T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-boda-2m.mp4",
+  "que": "Consejo · boda 2m"
+ },
+ {
+  "id": "2027-01-16_1300_boda-editorial",
+  "cuando": "2027-01-16T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-editorial.mp4",
+  "que": "Diseño Boda · Editorial"
+ },
+ {
+  "id": "2027-01-16_1700_h-reimprimir",
+  "cuando": "2027-01-16T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-reimprimir.mp4",
+  "que": "Humor · reimprimir"
+ },
+ {
+  "id": "2027-01-16_2000_cuando-mandar",
+  "cuando": "2027-01-16T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/cuando-mandar.mp4",
+  "que": "Cuando mandar"
+ },
+ {
+  "id": "2027-01-17_0900_p-noche",
+  "cuando": "2027-01-17T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-noche.mp4",
+  "que": "Paleta del día · noche"
+ },
+ {
+  "id": "2027-01-17_1300_xv-rosa-palo",
+  "cuando": "2027-01-17T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-rosa-palo.mp4",
+  "que": "Diseño XV · Rosa Palo"
+ },
+ {
+  "id": "2027-01-17_1700_o-sobre-3",
+  "cuando": "2027-01-17T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-3.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 3"
+ },
+ {
+  "id": "2027-01-17_1930_como-pedir",
+  "cuando": "2027-01-17T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/como-pedir/01.jpg",
+   "contenido/posts/como-pedir/02.jpg",
+   "contenido/posts/como-pedir/03.jpg",
+   "contenido/posts/como-pedir/04.jpg",
+   "contenido/posts/como-pedir/05.jpg",
+   "contenido/posts/como-pedir/06.jpg"
+  ],
+  "caption": "Cómo pedir tu invitación en 3 pasos:\n\n1. Elige tu diseño del catálogo.\n2. Mándanos por WhatsApp tus datos, tus fotos y tu canción.\n3. Recibe tu enlace, pide tus cambios (2 rondas incluidas) y compártelo.\n\nReservas con el 50% y el resto al terminar: Pago Móvil, Zelle, Binance (USDT) o efectivo en dólares.\nWhatsApp 0424-164-6158.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "como pedir"
+ },
+ {
+  "id": "2027-01-17_2000_r-reserva-c",
+  "cuando": "2027-01-17T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-c.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-18_0900_s-baile",
+  "cuando": "2027-01-18T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/s-baile.mp4",
+  "que": "Canciones · baile"
+ },
+ {
+  "id": "2027-01-18_1300_cumple-esmeralda",
+  "cuando": "2027-01-18T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/cumple-esmeralda.mp4",
+  "que": "Diseño Cumpleaños · Esmeralda"
+ },
+ {
+  "id": "2027-01-18_1700_o-torta",
+  "cuando": "2027-01-18T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-torta.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · torta"
+ },
+ {
+  "id": "2027-01-18_2000_elige-xv",
+  "cuando": "2027-01-18T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-xv.mp4",
+  "que": "Elige xv"
+ },
+ {
+  "id": "2027-01-19_0900_c-boda-1s",
+  "cuando": "2027-01-19T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-boda-1s.mp4",
+  "que": "Consejo · boda 1s"
+ },
+ {
+  "id": "2027-01-19_1300_xv-rose-gold",
+  "cuando": "2027-01-19T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-rose-gold.mp4",
+  "que": "Diseño XV · Rose Gold"
+ },
+ {
+  "id": "2027-01-19_1700_q-lluvia",
+  "cuando": "2027-01-19T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-lluvia.mp4",
+  "que": "Mini quiz · lluvia"
+ },
+ {
+  "id": "2027-01-19_1930_paletas-xv-2",
+  "cuando": "2027-01-19T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/paletas-xv-2/01.jpg",
+   "contenido/posts/paletas-xv-2/02.jpg",
+   "contenido/posts/paletas-xv-2/03.jpg",
+   "contenido/posts/paletas-xv-2/04.jpg",
+   "contenido/posts/paletas-xv-2/05.jpg",
+   "contenido/posts/paletas-xv-2/06.jpg"
+  ],
+  "caption": "Cuatro paletas más para tus XV: Coral, Menta, Vino y Plata. Guárdalo y enséñaselo a tu mamá.\n\nTu invitación la adaptamos a tus colores: WhatsApp 0424-164-6158.\n\n#xvaños #quinceañera #invitacionesdigitales #invitacionesxv #misxv #venezuela",
+  "que": "paletas xv 2"
+ },
+ {
+  "id": "2027-01-19_2000_precio-b",
+  "cuando": "2027-01-19T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-b.mp4",
+  "que": "Precio 47$ (versión 2)"
+ },
+ {
+  "id": "2027-01-20_0900_p-rojo",
+  "cuando": "2027-01-20T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-rojo.mp4",
+  "que": "Paleta del día · rojo"
+ },
+ {
+  "id": "2027-01-20_1300_boda-esmeralda",
+  "cuando": "2027-01-20T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-esmeralda.mp4",
+  "que": "Diseño Boda · Esmeralda"
+ },
+ {
+  "id": "2027-01-20_1700_h-perdida",
+  "cuando": "2027-01-20T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-perdida.mp4",
+  "que": "Humor · perdida"
+ },
+ {
+  "id": "2027-01-20_2000_como-pedir",
+  "cuando": "2027-01-20T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/como-pedir.mp4",
+  "que": "Como pedir"
+ },
+ {
+  "id": "2027-01-21_0900_p-salvia",
+  "cuando": "2027-01-21T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-salvia.mp4",
+  "que": "Paleta del día · salvia"
+ },
+ {
+  "id": "2027-01-21_1300_xv-tiara",
+  "cuando": "2027-01-21T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-tiara.mp4",
+  "que": "Diseño XV · Tiara"
+ },
+ {
+  "id": "2027-01-21_1700_o-tamano",
+  "cuando": "2027-01-21T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-tamano.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · tamano"
+ },
+ {
+  "id": "2027-01-21_1930_disenos-cumple",
+  "cuando": "2027-01-21T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/disenos-cumple/01.jpg",
+   "contenido/posts/disenos-cumple/02.jpg",
+   "contenido/posts/disenos-cumple/03.jpg",
+   "contenido/posts/disenos-cumple/04.jpg",
+   "contenido/posts/disenos-cumple/05.jpg",
+   "contenido/posts/disenos-cumple/06.jpg"
+  ],
+  "caption": "No solo XV y bodas: diseños para tu cumpleaños. Brindis, Noche, Esmeralda y Mariana, con tus fotos y tu canción.\n\nPídela por WhatsApp 0424-164-6158.\n\n#cumpleaños #invitacionesdigitales #invitacioncumpleaños #fiesta #venezuela",
+  "que": "disenos cumple"
+ },
+ {
+  "id": "2027-01-21_2000_r-reserva-b",
+  "cuando": "2027-01-21T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-b.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-22_0900_c-xv-6m",
+  "cuando": "2027-01-22T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-xv-6m.mp4",
+  "que": "Consejo · xv 6m"
+ },
+ {
+  "id": "2027-01-22_1300_cumple-mariana",
+  "cuando": "2027-01-22T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/cumple-mariana.mp4",
+  "que": "Diseño Cumpleaños · Mariana"
+ },
+ {
+  "id": "2027-01-22_1700_o-entrada",
+  "cuando": "2027-01-22T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-entrada.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · entrada"
+ },
+ {
+  "id": "2027-01-22_2000_elige-boda",
+  "cuando": "2027-01-22T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-boda.mp4",
+  "que": "Elige boda"
+ },
+ {
+  "id": "2027-01-23_0900_c-errores",
+  "cuando": "2027-01-23T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-errores.mp4",
+  "que": "Consejo · errores"
+ },
+ {
+  "id": "2027-01-23_1300_xv-tiffany",
+  "cuando": "2027-01-23T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-tiffany.mp4",
+  "que": "Diseño XV · Tiffany"
+ },
+ {
+  "id": "2027-01-23_1700_o-sobre-4",
+  "cuando": "2027-01-23T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-4.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 4"
+ },
+ {
+  "id": "2027-01-23_2000_formas-pago",
+  "cuando": "2027-01-23T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/formas-pago.mp4",
+  "que": "Formas de pago y reserva con 50%"
+ },
+ {
+  "id": "2027-01-24_0900_p-celeste",
+  "cuando": "2027-01-24T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/p-celeste.mp4",
+  "que": "Paleta del día · celeste"
+ },
+ {
+  "id": "2027-01-24_1300_boda-gris-perla",
+  "cuando": "2027-01-24T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-gris-perla.mp4",
+  "que": "Diseño Boda · Gris Perla"
+ },
+ {
+  "id": "2027-01-24_1700_o-vestido",
+  "cuando": "2027-01-24T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-vestido.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · vestido"
+ },
+ {
+  "id": "2027-01-24_1930_canciones-boda",
+  "cuando": "2027-01-24T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/canciones-boda/01.jpg",
+   "contenido/posts/canciones-boda/02.jpg",
+   "contenido/posts/canciones-boda/03.jpg",
+   "contenido/posts/canciones-boda/04.jpg",
+   "contenido/posts/canciones-boda/05.jpg"
+  ],
+  "caption": "Guárdalo para tu DJ: canciones para la entrada de la novia, el primer baile y el baile con papá.\n\n¿Cuál falta en la lista? Escríbela en los comentarios. Y si quieres que tu canción suene al abrir tu invitación, escríbenos al 0424-164-6158.\n\n#bodasvenezuela #novias2027 #invitacionesdeboda #invitacionesdigitales #bodas2027 #venezuela",
+  "que": "canciones boda"
+ },
+ {
+  "id": "2027-01-24_2000_faq-1",
+  "cuando": "2027-01-24T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/faq-1.mp4",
+  "que": "Faq 1"
+ },
+ {
+  "id": "2027-01-25_0900_c-pedida",
+  "cuando": "2027-01-25T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-pedida.mp4",
+  "que": "Consejo · pedida"
+ },
+ {
+  "id": "2027-01-25_1300_xv-vino",
+  "cuando": "2027-01-25T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/xv-vino.mp4",
+  "que": "Diseño XV · Vino"
+ },
+ {
+  "id": "2027-01-25_1700_q-rsvp",
+  "cuando": "2027-01-25T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-rsvp.mp4",
+  "que": "Mini quiz · rsvp"
+ },
+ {
+  "id": "2027-01-25_2000_r-reserva-a",
+  "cuando": "2027-01-25T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-a.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-26_0900_c-despues-si",
+  "cuando": "2027-01-26T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-despues-si.mp4",
+  "que": "Consejo · despues si"
+ },
+ {
+  "id": "2027-01-26_1300_cumple-noche",
+  "cuando": "2027-01-26T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/cumple-noche.mp4",
+  "que": "Diseño Cumpleaños · Noche"
+ },
+ {
+  "id": "2027-01-26_1700_h-direccion",
+  "cuando": "2027-01-26T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-direccion.mp4",
+  "que": "Humor · direccion"
+ },
+ {
+  "id": "2027-01-26_2000_que-incluye",
+  "cuando": "2027-01-26T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/que-incluye.mp4",
+  "que": "Que incluye"
+ },
+ {
+  "id": "2027-01-27_0900_s-entrada",
+  "cuando": "2027-01-27T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/s-entrada.mp4",
+  "que": "Canciones · entrada"
+ },
+ {
+  "id": "2027-01-27_1300_boda-kraft",
+  "cuando": "2027-01-27T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-kraft.mp4",
+  "que": "Diseño Boda · Kraft"
+ },
+ {
+  "id": "2027-01-27_1700_san-valentin",
+  "cuando": "2027-01-27T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/san-valentin.mp4",
+  "que": "¿Te van a pedir la mano?"
+ },
+ {
+  "id": "2027-01-27_1930_te-piden-la-mano",
+  "cuando": "2027-01-27T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/te-piden-la-mano/01.jpg",
+   "contenido/posts/te-piden-la-mano/02.jpg",
+   "contenido/posts/te-piden-la-mano/03.jpg",
+   "contenido/posts/te-piden-la-mano/04.jpg",
+   "contenido/posts/te-piden-la-mano/05.jpg"
+  ],
+  "caption": "¿Te van a pedir la mano este San Valentín? Cuando digas que sí, tu invitación de boda la hacemos nosotros: con las fotos de la pedida, su historia, el mapa y la confirmación por WhatsApp.\n\nGuárdalo para ese día y etiqueta a quien tenga que verlo 💍\n\n#bodasvenezuela #novias2027 #invitacionesdeboda #invitacionesdigitales #bodas2027 #venezuela",
+  "que": "te piden la mano"
+ },
+ {
+  "id": "2027-01-27_2000_precio-a",
+  "cuando": "2027-01-27T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-a.mp4",
+  "que": "Precio 47$ y lo que incluye"
+ },
+ {
+  "id": "2027-01-28_0900_f-boda",
+  "cuando": "2027-01-28T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/f-boda.mp4",
+  "que": "Frases · boda"
+ },
+ {
+  "id": "2027-01-28_1300_boda-lavanda",
+  "cuando": "2027-01-28T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-lavanda.mp4",
+  "que": "Diseño Boda · Lavanda"
+ },
+ {
+  "id": "2027-01-28_1700_o-sobre-1",
+  "cuando": "2027-01-28T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-1.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 1"
+ },
+ {
+  "id": "2027-01-28_2000_elige-otros",
+  "cuando": "2027-01-28T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/elige-otros.mp4",
+  "que": "Elige otros"
+ },
+ {
+  "id": "2027-01-29_0900_s-baile",
+  "cuando": "2027-01-29T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/s-baile.mp4",
+  "que": "Canciones · baile"
+ },
+ {
+  "id": "2027-01-29_1300_boda-malva",
+  "cuando": "2027-01-29T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-malva.mp4",
+  "que": "Diseño Boda · Malva"
+ },
+ {
+  "id": "2027-01-29_1700_o-hora",
+  "cuando": "2027-01-29T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-hora.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · hora"
+ },
+ {
+  "id": "2027-01-29_2000_r-reserva-c",
+  "cuando": "2027-01-29T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-c.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-01-30_0900_c-boda-12m",
+  "cuando": "2027-01-30T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-boda-12m.mp4",
+  "que": "Consejo · boda 12m"
+ },
+ {
+  "id": "2027-01-30_1300_boda-marfil",
+  "cuando": "2027-01-30T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-marfil.mp4",
+  "que": "Diseño Boda · Marfil"
+ },
+ {
+  "id": "2027-01-30_1700_q-etiqueta",
+  "cuando": "2027-01-30T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-etiqueta.mp4",
+  "que": "Mini quiz · etiqueta"
+ },
+ {
+  "id": "2027-01-30_1930_precios-2",
+  "cuando": "2027-01-30T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/precios-2/01.jpg",
+   "contenido/posts/precios-2/02.jpg",
+   "contenido/posts/precios-2/03.jpg",
+   "contenido/posts/precios-2/04.jpg",
+   "contenido/posts/precios-2/05.jpg",
+   "contenido/posts/precios-2/06.jpg",
+   "contenido/posts/precios-2/07.jpg"
+  ],
+  "caption": "Tu invitación web completa por 47$:\n\n✦ Sobre que se abre al tocar el sello\n✦ Tu canción\n✦ Tus fotos en carrusel\n✦ Cuenta regresiva\n✦ Mapa con «Cómo llegar»\n✦ Código de vestimenta\n✦ Confirmación por WhatsApp\n✦ 2 rondas de cambios\n✦ Activa hasta 15 días después del evento\n\nReservas con el 50% y el resto al terminar: Pago Móvil, Zelle, Binance (USDT) o efectivo en dólares.\nPídela por WhatsApp 0424-164-6158.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "precios 2"
+ },
+ {
+  "id": "2027-01-30_2000_faq-2",
+  "cuando": "2027-01-30T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/faq-2.mp4",
+  "que": "Faq 2"
+ },
+ {
+  "id": "2027-01-31_0900_b-colores-boda",
+  "cuando": "2027-01-31T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/b-colores-boda.mp4",
+  "que": "Detrás de cámaras · colores boda"
+ },
+ {
+  "id": "2027-01-31_1300_boda-menta",
+  "cuando": "2027-01-31T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-menta.mp4",
+  "que": "Diseño Boda · Menta"
+ },
+ {
+  "id": "2027-01-31_1700_h-confirmaron",
+  "cuando": "2027-01-31T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-confirmaron.mp4",
+  "que": "Humor · confirmaron"
+ },
+ {
+  "id": "2027-01-31_2000_precio-b",
+  "cuando": "2027-01-31T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/precio-b.mp4",
+  "que": "Precio 47$ (versión 2)"
+ },
+ {
+  "id": "2027-02-01_0900_c-pedida",
+  "cuando": "2027-02-01T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-pedida.mp4",
+  "que": "Consejo · pedida"
+ },
+ {
+  "id": "2027-02-01_1300_boda-mostaza",
+  "cuando": "2027-02-01T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-mostaza.mp4",
+  "que": "Diseño Boda · Mostaza"
+ },
+ {
+  "id": "2027-02-01_1700_san-valentin",
+  "cuando": "2027-02-01T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/san-valentin.mp4",
+  "que": "¿Te van a pedir la mano?"
+ },
+ {
+  "id": "2027-02-01_2000_web-vs-impresa",
+  "cuando": "2027-02-01T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/web-vs-impresa.mp4",
+  "que": "Web vs impresa"
+ },
+ {
+  "id": "2027-02-02_0900_c-despues-si",
+  "cuando": "2027-02-02T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-despues-si.mp4",
+  "que": "Consejo · despues si"
+ },
+ {
+  "id": "2027-02-02_1300_boda-negro-oro",
+  "cuando": "2027-02-02T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-negro-oro.mp4",
+  "que": "Diseño Boda · Negro oro"
+ },
+ {
+  "id": "2027-02-02_1700_o-lugar",
+  "cuando": "2027-02-02T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-lugar.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · lugar"
+ },
+ {
+  "id": "2027-02-02_1930_paletas-boda-2",
+  "cuando": "2027-02-02T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/paletas-boda-2/01.jpg",
+   "contenido/posts/paletas-boda-2/02.jpg",
+   "contenido/posts/paletas-boda-2/03.jpg",
+   "contenido/posts/paletas-boda-2/04.jpg",
+   "contenido/posts/paletas-boda-2/05.jpg",
+   "contenido/posts/paletas-boda-2/06.jpg"
+  ],
+  "caption": "Cuatro paletas más para tu boda: Malva, Mostaza, Durazno y Gris perla. Guárdalo y compártelo con tu prometido.\n\nTu invitación a juego: WhatsApp 0424-164-6158.\n\n#bodasvenezuela #novias2027 #invitacionesdeboda #invitacionesdigitales #bodas2027 #venezuela",
+  "que": "paletas boda 2"
+ },
+ {
+  "id": "2027-02-02_2000_r-reserva-b",
+  "cuando": "2027-02-02T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-b.mp4",
+  "que": "Reserva con el 50%"
+ },
+ {
+  "id": "2027-02-03_0900_s-baile",
+  "cuando": "2027-02-03T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/s-baile.mp4",
+  "que": "Canciones · baile"
+ },
+ {
+  "id": "2027-02-03_1300_boda-plata",
+  "cuando": "2027-02-03T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-plata.mp4",
+  "que": "Diseño Boda · Plata"
+ },
+ {
+  "id": "2027-02-03_1700_o-sobre-2",
+  "cuando": "2027-02-03T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/o-sobre-2.mp4",
+  "que": "Esto o aquello (responden 1 o 2) · sobre 2"
+ },
+ {
+  "id": "2027-02-03_2000_separa-fecha",
+  "cuando": "2027-02-03T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/separa-fecha.mp4",
+  "que": "Separa fecha"
+ },
+ {
+  "id": "2027-02-04_0900_c-savedate",
+  "cuando": "2027-02-04T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-savedate.mp4",
+  "que": "Consejo · savedate"
+ },
+ {
+  "id": "2027-02-04_1300_boda-rosa-empolvado",
+  "cuando": "2027-02-04T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-rosa-empolvado.mp4",
+  "que": "Diseño Boda · Rosa Empolvado"
+ },
+ {
+  "id": "2027-02-04_1700_q-boda",
+  "cuando": "2027-02-04T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/q-boda.mp4",
+  "que": "Mini quiz · boda"
+ },
+ {
+  "id": "2027-02-04_2000_formas-pago",
+  "cuando": "2027-02-04T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/formas-pago.mp4",
+  "que": "Formas de pago y reserva con 50%"
+ },
+ {
+  "id": "2027-02-05_0900_f-boda",
+  "cuando": "2027-02-05T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/f-boda.mp4",
+  "que": "Frases · boda"
+ },
+ {
+  "id": "2027-02-05_1300_boda-salvia-oro",
+  "cuando": "2027-02-05T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-salvia-oro.mp4",
+  "que": "Diseño Boda · Salvia oro"
+ },
+ {
+  "id": "2027-02-05_1700_san-valentin",
+  "cuando": "2027-02-05T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/san-valentin.mp4",
+  "que": "¿Te van a pedir la mano?"
+ },
+ {
+  "id": "2027-02-05_1930_favoritos",
+  "cuando": "2027-02-05T19:30:00-04:00",
+  "tipo": "post",
+  "imagenes": [
+   "contenido/posts/favoritos/01.jpg",
+   "contenido/posts/favoritos/02.jpg",
+   "contenido/posts/favoritos/03.jpg",
+   "contenido/posts/favoritos/04.jpg",
+   "contenido/posts/favoritos/05.jpg",
+   "contenido/posts/favoritos/06.jpg"
+  ],
+  "caption": "Nuestros favoritos de la temporada: Valentina, Camila & Sebastián, Gala y Editorial. ¿Con cuál te quedas?\n\nPídela por WhatsApp 0424-164-6158.\n\n#invitacionesdigitales #invitacionweb #xvaños #bodasvenezuela #babyshower #bautizo #venezuela",
+  "que": "favoritos"
+ },
+ {
+  "id": "2027-02-05_2000_cuando-mandar",
+  "cuando": "2027-02-05T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/cuando-mandar.mp4",
+  "que": "Cuando mandar"
+ },
+ {
+  "id": "2027-02-06_0900_c-boda-6m",
+  "cuando": "2027-02-06T09:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/c-boda-6m.mp4",
+  "que": "Consejo · boda 6m"
+ },
+ {
+  "id": "2027-02-06_1300_boda-terracota",
+  "cuando": "2027-02-06T13:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/boda-terracota.mp4",
+  "que": "Diseño Boda · Terracota"
+ },
+ {
+  "id": "2027-02-06_1700_h-vestimenta",
+  "cuando": "2027-02-06T17:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/h-vestimenta.mp4",
+  "que": "Humor · vestimenta"
+ },
+ {
+  "id": "2027-02-06_2000_r-reserva-a",
+  "cuando": "2027-02-06T20:00:00-04:00",
+  "tipo": "historia",
+  "archivo": "contenido/historias/r-reserva-a.mp4",
+  "que": "Reserva con el 50%"
+ }
+]

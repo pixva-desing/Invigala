@@ -1,0 +1,32 @@
+name: Publicar en Instagram
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            contenido/calendario.json
+            contenido/publicado.json
+            scripts
+          sparse-checkout-cone-mode: false
+      - name: Publicar lo que toca
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 scripts/publicar_instagram.py
+      - name: Guardar lo publicado
+        run: |
+          git config user.name "invigala-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add contenido/publicado.json
+          git diff --cached --quiet || (git commit -m "Publicado en Instagram" && git push)
