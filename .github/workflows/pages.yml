@@ -24,7 +24,7 @@ jobs:
             curl -fsSL -o p$n.zip "https://raw.githubusercontent.com/pixvaweb/invigala/main/invigala-parte-$n.zip"
             unzip -o p$n.zip -d _site
           done
-          grep -rl 'pixvaweb.github.io' _site | xargs sed -i 's#pixvaweb.github.io#pixva-desing.github.io#g'
+          grep -rl 'pixvaweb.github.io' _site | xargs -r sed -i 's#pixvaweb.github.io#pixva-desing.github.io#g'
           touch _site/.nojekyll
           grep -rl 'pixva-desing.github.io/invigala' _site | xargs sed -i 's#pixva-desing.github.io/invigala#pixva-desing.github.io/Invigala#g'
       - uses: actions/configure-pages@v5
