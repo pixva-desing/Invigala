@@ -1,10 +1,13 @@
 """Publica en Instagram lo que toca según contenido/calendario.json (historias y carruseles).
 Lo corre GitHub Actions cada 15 minutos. Necesita los secretos IG_USER_ID e IG_TOKEN."""
-import json, os, time, datetime as dt, urllib.request, urllib.parse
+import json, os, sys, time, datetime as dt, urllib.request, urllib.parse
 
 API = 'https://graph.facebook.com/v21.0'
-UID = os.environ['IG_USER_ID']
-TOKEN = os.environ['IG_TOKEN']
+UID = os.environ.get('IG_USER_ID', '').strip()
+TOKEN = os.environ.get('IG_TOKEN', '').strip()
+if not UID or not TOKEN:
+    print('::warning::Faltan los secretos IG_USER_ID e IG_TOKEN: no se publica nada todavía.')
+    sys.exit(0)
 BASE = os.environ.get('MEDIA_BASE', 'https://pixva-desing.github.io/Invigala').rstrip('/')
 CAL = 'contenido/calendario.json'
 DONE = 'contenido/publicado.json'
