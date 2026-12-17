@@ -293,23 +293,7 @@ body.barOn #music{bottom:calc(84px + var(--sb))}
 .closed{min-height:100svh;display:grid;place-items:center;padding:40px 28px;text-align:center}
 .closed p{font:italic 400 clamp(28px,7vw,42px)/1.3 var(--serif);max-width:14em;margin:0;text-wrap:balance}
 
-@media (min-width:900px){
-  .hero{grid-template-columns:1.05fr 1fr;min-height:min(100svh,980px);color:var(--prof)}
-  .hero .ph{position:relative;inset:auto;z-index:0;min-height:100%}
-  .hero .grad{display:none}
-  .hero .txt{align-self:center;padding:80px 48px}
-  .names{font-size:clamp(84px,7.4vw,124px)}
-  .frase .grid{grid-template-columns:1fr 1fr;align-items:center;gap:90px;max-width:1000px;margin:0 auto}
-  .quote{text-align:left;font-size:44px}
-  .cards{grid-template-columns:1fr 1fr}
-  .cards.one{grid-template-columns:minmax(0,560px);justify-content:center}
-  .ev{min-height:380px}
-  .fam .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .gcards{grid-template-columns:1fr 1fr}
-  .galwrap{margin:44px 0 0}
-  .gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:0;overflow:visible}
-  .galctl{display:none}
-}
+
 @media (min-aspect-ratio:10/16){.stage{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 94%,transparent),linear-gradient(to right,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 94%,transparent),linear-gradient(to right,transparent,#000 4%,#000 96%,transparent)}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -348,6 +332,18 @@ background:radial-gradient(120% 90% at 50% 0%,#7B3AA0 0%,#4A1F66 50%,#1E0F2B 100
 .gifts.sobres h3{position:relative;font:400 clamp(44px,12vw,56px)/1 var(--script);color:#fff;margin:0 0 6px;text-shadow:0 0 18px rgba(201,163,222,.6)}
 .gifts.sobres .gk{position:relative;font:500 11px/1 var(--sans);letter-spacing:.34em;padding-left:.34em;text-transform:uppercase;color:#D9C3E8;margin:0 0 18px}
 .gifts.sobres>p:not(.gk){position:relative;font:italic 400 23px/1.4 var(--serif);color:#F3ECF8;max-width:20em}
+
+/* PC: invitación en columna sobre fondo de disco */
+@media (min-width:700px){
+html{background:#14081D}
+body{background:transparent}
+body::before{content:"";position:fixed;inset:-60px;z-index:-2;background:url(fotos/portada.webp) center 30%/cover;filter:blur(38px) brightness(.5) saturate(1.25)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 80% at 50% 45%,transparent,rgba(20,8,29,.75))}
+#app{position:relative;max-width:480px;margin:0 auto;background:var(--marfil);box-shadow:0 0 0 1px rgba(233,234,238,.22),0 40px 120px -20px rgba(0,0,0,.75),0 0 90px rgba(138,69,179,.35)}
+.hero{min-height:min(100svh,960px)}
+#bar{left:50%;right:auto;width:480px;transform:translateX(-50%)}
+#music{right:calc(50% - 240px + 14px)}
+}
 </style>
 <style id="mejoras">.mj-sec{position:relative}
 .mj-alt{background:var(--mj-alt)}
