@@ -364,7 +364,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradi
 .bo.b2{left:50%;width:76px;margin-left:-38px;animation-duration:5s}
 .bo.b3{right:14%;width:64px;animation-delay:-2.6s}
 @keyframes colum{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
-</style>
+.tl .nt{display:block;margin-top:4px;font:italic 400 17px/1.2 var(--serif);color:var(--salvia);opacity:.85}.nota-it{max-width:22em;margin-left:auto;margin-right:auto}</style>
 <style id="mejoras">.mj-sec{position:relative}
 .mj-alt{background:var(--mj-alt)}
 .mj-head{text-align:center}
@@ -505,23 +505,49 @@ const CONFIG = {
  "itinerario": [
   {
    "hora": "7:00 p.m.",
-   "titulo": "Recepción",
-   "icono": "copas"
+   "titulo": "Llegada de los invitados",
+   "icono": "llegada"
   },
   {
    "hora": "8:00 p.m.",
+   "titulo": "Llegada de la quinceañera",
+   "icono": "corona"
+  },
+  {
+   "hora": "8:10 p.m.",
    "titulo": "Vals",
-   "icono": "vals"
+   "icono": "vals",
+   "nota": "Se cierran las puertas"
   },
   {
-   "hora": "9:00 p.m.",
-   "titulo": "Cena",
-   "icono": "cena"
+   "hora": "8:40 p.m.",
+   "titulo": "Brindis",
+   "icono": "copas"
   },
   {
-   "hora": "10:00 p.m.",
-   "titulo": "¡A bailar!",
-   "icono": "fiesta"
+   "hora": "8:50 p.m.",
+   "titulo": "Cantamos el cumpleaños",
+   "icono": "vela"
+  },
+  {
+   "hora": "12:00 a.m.",
+   "titulo": "Hora loca",
+   "icono": "antifaz"
+  },
+  {
+   "hora": "1:30 a.m.",
+   "titulo": "Se reparte el pastel",
+   "icono": "pastel"
+  },
+  {
+   "hora": "2:00 a.m.",
+   "titulo": "Show off",
+   "icono": "bola"
+  },
+  {
+   "hora": "2:10 a.m.",
+   "titulo": "Se comienza a limpiar",
+   "icono": "escoba"
   }
  ],
  "dressCode": {
@@ -559,7 +585,7 @@ const CONFIG = {
  },
  "calendario": {
   "titulo": "XV años de Chrystal Victoria",
-  "fin": "2027-03-21T02:00:00-04:00",
+  "fin": "2027-03-21T02:30:00-04:00",
   "lugar": "Casa Esmeralda Eventos, San Diego, Carabobo"
  },
  "soloAdultos": "",
@@ -592,7 +618,7 @@ const CONFIG = {
  },
  "cierrePublicacion": "2027-04-19T00:00:00-04:00",
  "textoCerrada": "Esta invitación ya cerró. Gracias por acompañarme.",
- "notaItinerario": "Te pido puntualidad, por favor."
+ "notaItinerario": "Cuento con la presencia de todos ustedes para el momento más importante de la noche. Por eso quiero que disfrutemos juntos a la hora pautada."
 };
 /* ===================================================================== */
 
@@ -626,6 +652,14 @@ const evCard = (e, cls) => `<article class="ev ${cls || ''} rv">${cls === 'photo
 const gal = (C.fotos.galeria || []).filter(ok);
 const eventos = [C.ceremonia, C.recepcion].filter(e => e && e.lugar);
 const ICONS = {
+  llegada: '<path d="M10 40V20l14-12 14 12v20"/><path d="M19 40V28h10v12"/><path d="M6 40h36"/><path d="M24 4v4"/>',
+  corona: '<path d="M9 34l-3-18 10 8 8-14 8 14 10-8-3 18z"/><path d="M9 39h30"/><circle cx="24" cy="10" r="1.6"/>',
+  vela: '<path d="M18 40V20h12v20"/><path d="M24 20v-5"/><path d="M24 15c-3-3-2-6 0-9 2 3 3 6 0 9z"/><path d="M12 40h24"/><path d="M18 27h12"/>',
+  antifaz: '<path d="M5 20c7-5 14-4 19 2 5-6 12-7 19-2-1 9-6 14-12 13-4-1-5-5-7-5s-3 4-7 5C11 34 6 29 5 20z"/><ellipse cx="15.5" cy="24" rx="3.5" ry="2.4"/><ellipse cx="32.5" cy="24" rx="3.5" ry="2.4"/><path d="M43 18l3-6M41 15l2-7"/>',
+  pastel: '<path d="M9 40V27h30v13"/><path d="M13 27v-9h22v9"/><path d="M9 32c4 3 8 3 10 0 2 3 8 3 10 0 2 3 6 3 10 0"/><path d="M24 18v-5"/><path d="M24 13c-2-2-1-4 0-6 1 2 2 4 0 6z"/><path d="M6 40h36"/>',
+  bola: '<path d="M24 3v8"/><circle cx="24" cy="26" r="15"/><path d="M9 26h30M24 11v30M13 16c7 4 15 4 22 0M13 36c7-4 15-4 22 0"/><path d="M41 8l1.5 3 3 1.5-3 1.5L41 17l-1.5-3-3-1.5 3-1.5z"/>',
+  escoba: '<path d="M34 5L22 27"/><path d="M15 25l12 6-4 12c-6-1-11-4-14-8z"/><path d="M14 38l3-5M19 41l2-6"/>',
+
   anillos: '<circle cx="19" cy="29" r="9"/><circle cx="29" cy="29" r="9"/><path d="M15 16l2-3h4l2 3-4 4z"/>',
   copas: '<path d="M11 9h9l-1 9a3.6 3.6 0 01-7 0z"/><path d="M15.5 22v11M12 33h7"/><path d="M28 9h9l-1 9a3.6 3.6 0 01-7 0z"/><path d="M32.5 22v11M29 33h7"/><path d="M24 4v3M20.5 5.5l1.5 1.5M27.5 5.5L26 7"/>',
   cena: '<circle cx="24" cy="26" r="10"/><circle cx="24" cy="26" r="6"/><path d="M8 13v5a2 2 0 004 0v-5M10 18v20"/><path d="M39 13c-2.5 3-2.5 8 0 10v15"/>',
@@ -639,7 +673,7 @@ const rasca = (C.fechaRasca || []).filter(Boolean);
 
 let h = `<header class="hero" id="hero">
   ${ok(C.fotos.portada) ? `<div class="ph px">${pic(C.fotos.portada, true)}</div><div class="grad"></div>` : ''}
-  <div class="txt"><p class="kick">${esc(C.tipoEvento)}</p><h1 class="names">${esc(N1)}${N2 ? `<span class="amp">&amp;</span>${esc(N2)}` : ''}</h1><span class="line"></span><p class="date">${esc(C.fechaTexto)}</p></div>
+  <div class="txt"><p class="kick">${esc(C.tipoEvento)}</p><h1 class="names">${esc(N1)}${N2 ? `<span class="amp">&amp;</span>${esc(N2)}` : ''}</h1><span class="line"></span></div>
 </header>`;
 if (C.familia && (C.familia.grupos || []).length) h += `<section class="sec fam"><div class="wrap rv">${C.familia.intro ? `<p class="lead">${esc(C.familia.intro)}</p>` : ''}${orn}
   <div class="cols">${C.familia.grupos.map(g => `<div><h3>${esc(g.titulo)}</h3>${g.nombres.map(n => `<p>${esc(n)}</p>`).join('')}</div>`).join('')}</div></div></section>`;
@@ -654,7 +688,7 @@ h += `<section class="sec" id="fecha" style="background:var(--papel)"><div class
 if (eventos.length) h += `<section class="sec" id="celebracion"><div class="wrap"><div class="rv"><h2 class="h2">La celebración</h2>${orn}</div>
   <div class="cards ${eventos.length === 1 ? 'one' : ''}">${C.ceremonia && C.ceremonia.lugar ? evCard(C.ceremonia) : ''}${C.recepcion && C.recepcion.lugar ? evCard(C.recepcion, ok(C.recepcion.foto) ? 'photo' : '') : ''}</div></div></section>`;
 if ((C.itinerario || []).length) h += `<section class="sec" id="itinerario" style="background:var(--papel)"><div class="wrap"><div class="rv"><h2 class="h2">Itinerario</h2>${orn}</div>
-  <ol class="tl rv">${C.itinerario.map(it => `<li><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true">${ICONS[it.icono] || ICONS.anillos}</svg></span><span><span class="hr">${esc(it.hora)}</span><span class="tt">${esc(it.titulo)}</span></span></li>`).join('')}</ol>${C.notaItinerario ? `<p class="nota-it rv">${esc(C.notaItinerario)}</p>` : ''}</div></section>`;
+  <ol class="tl rv">${C.itinerario.map(it => `<li><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true">${ICONS[it.icono] || ICONS.anillos}</svg></span><span><span class="hr">${esc(it.hora)}</span><span class="tt">${esc(it.titulo)}</span>${it.nota ? `<span class="nt">${esc(it.nota)}</span>` : ''}</span></li>`).join('')}</ol>${C.notaItinerario ? `<p class="nota-it rv">${esc(C.notaItinerario)}</p>` : ''}</div></section>`;
 if ((dc && dc.texto) || (rg && rg.texto)) {
   h += `<section class="sec" id="detalles"><div class="wrap"><div class="rv"><h2 class="h2">${dc && dc.texto ? 'Dress code' : esc(rg.titulo || 'Regalos')}</h2>${orn}</div>`;
   if (dc && dc.texto) h += `<div class="dress rv"><div class="figs"><figure>${VESTIDO}<figcaption>Vestido de gala</figcaption></figure><figure>${TRAJE}<figcaption>Traje oscuro</figcaption></figure></div>
@@ -684,7 +718,7 @@ app.innerHTML = h;
 $('#cMono').innerHTML = C.iniciales[1] ? `${esc(C.iniciales[0])}<i>&amp;</i>${esc(C.iniciales[1])}` : esc(C.iniciales[0]);
 $('#cKick').textContent = C.tipoEvento;
 $('#cNames').innerHTML = N2 ? `${esc(N1)}<b>&amp;</b>${esc(N2)}` : esc(N1);
-$('#cDate').textContent = rasca.join(' · ');
+$('#cDate').textContent = '';
 $('.hint').textContent = C.apertura.texto;
 
 /* ---------- Revelados ---------- */
