@@ -124,6 +124,31 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 .mv.ok .mvph{opacity:0}
 .mvbody iframe{border:0;width:100%;height:100%;background:transparent;opacity:0;transition:opacity .45s;position:relative;z-index:1}.mv.ok .mvbody iframe{opacity:1}
 @media(min-width:720px){.mvbody{padding:6px 0 24px}.mvbody iframe{width:min(430px,100%);border-radius:28px;box-shadow:0 0 0 8px #2a1c26}.mvph img{border-radius:28px;width:min(430px,100%)}.mv{background:#2a1c26}}
+
+/* precios a la vista */
+.cost{display:flex;align-items:baseline;gap:10px;margin:10px 0 0}
+.cost b{font:600 30px/1 var(--sans);letter-spacing:-.02em;font-variant-numeric:lining-nums}
+.cost span{font-size:14px;opacity:.7}
+.ptag{position:absolute;top:14px;right:14px;z-index:2;padding:7px 13px;border-radius:99px;background:var(--c);color:var(--o);font:600 15px/1 var(--sans);box-shadow:0 6px 16px -8px rgba(30,15,25,.6)}
+.card[data-tier=video] .ptag{background:var(--o);color:var(--c)}
+.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lead b{color:var(--o);font-weight:500}
+.tiers{display:grid;gap:18px;margin-top:34px}
+@media(min-width:900px){.tiers{grid-template-columns:repeat(3,1fr);align-items:start}.tier.star{transform:translateY(-12px)}}
+.tier{position:relative;border:1px solid rgba(228,198,143,.35);border-radius:26px;padding:28px 24px;display:grid;gap:16px;align-content:start}
+.tier.star{background:linear-gradient(170deg,#FFF8EE,var(--m) 60%,#F6E3C8);color:var(--c);border-color:var(--o);box-shadow:0 30px 60px -34px rgba(0,0,0,.7)}
+.tier.lux{background:linear-gradient(165deg,#5A3152,#22101E 70%);border-color:var(--o)}
+.tier .tg{justify-self:start;padding:7px 13px;border-radius:99px;box-shadow:0 0 0 1px var(--o);color:var(--o);font:500 13px/1 var(--sans)}
+.tier.star .tg{background:var(--c);box-shadow:none}
+.tier h3{font:500 30px/1.05 var(--serif);margin:0}
+.tier .who{margin:-8px 0 0;font-size:15px;opacity:.78}
+.tier .price{margin:0}
+.tier .price b{font:600 58px/1 var(--sans);letter-spacing:-.02em;color:var(--o);font-variant-numeric:lining-nums}
+.tier.star .price b{color:var(--c)}
+.tier .price span{font-size:15px;opacity:.75}
+.tier .feat{grid-template-columns:1fr}
+.tier.star .feat li::before{background:var(--o2)}
+.tier .btn{margin-top:6px;width:100%}
 </style>
 </head>
 <body data-f="xv">
@@ -132,19 +157,20 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
   <div class="hwrap">
     <p class="kick">Catálogo · XV años</p>
     <h1>Invitaciones de XV años</h1>
-    <p class="lead">Toca un diseño para abrirlo y pruébalo como lo verán tus invitados: el sobre, la música, la fecha para rascar y la confirmación.</p>
+    <p class="lead">Toca un diseño para abrirlo y pruébalo como lo verán tus invitados: el sobre, la música, la fecha para rascar y la confirmación. <b>Desde 27$.</b></p>
   </div>
 </header>
-<nav class="filt" aria-label="Tipo de evento"><div class="row"><button class="chip" type="button" data-f="all">Todos</button><button class="chip" type="button" data-f="boda">Bodas</button><button class="chip" type="button" data-f="xv">XV años</button><button class="chip" type="button" data-f="bautizo">Bautizo</button><button class="chip" type="button" data-f="baby">Baby shower</button><button class="chip" type="button" data-f="cumple">Cumpleaños</button></div></nav>
+<nav class="filt" aria-label="Tipo de evento"><div class="row"><button class="chip" type="button" data-f="all">Todos</button><button class="chip" type="button" data-f="video" hidden>Apertura en video · 37$</button><button class="chip" type="button" data-f="boda">Bodas</button><button class="chip" type="button" data-f="xv">XV años</button><button class="chip" type="button" data-f="bautizo">Bautizo</button><button class="chip" type="button" data-f="baby">Baby shower</button><button class="chip" type="button" data-f="cumple">Cumpleaños</button></div></nav>
 <main>
 <section class="grid" aria-label="Diseños">
 <article class="card" id="rosa" data-ev="xv" data-demo="../../demos/xv-rosa/" data-name="Rosa y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABRosa%20y%20oro%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F5E4E4">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Rosa y oro">
-    <span class="phone"><img src="../../img/xv-rosa-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-rosa-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Rosa y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre rosa empolvado con filo y lacre dorados. Al abrirse cae confeti y salen pétalos.</p>
     <ul class="tags"><li>Sobre real que se abre</li><li>Confeti</li><li>Música</li><li>Cuenta regresiva animada</li><li>Boletos de misa y fiesta</li></ul>
     <p class="pal"><i style="background:#E8C3C3"></i><i style="background:#C8A15A"></i><i style="background:#4E3440"></i><span>Se adapta a tus colores</span></p>
@@ -153,11 +179,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="lila" data-ev="xv" data-demo="../../demos/xv-lila/" data-name="Lila" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABLila%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#ECE6F5">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Lila">
-    <span class="phone"><img src="../../img/xv-lila-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-lila-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Lila</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre lila con lacre de plata que se parte en dos, con destellos y pétalos de lavanda.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Sobre real que se abre</li><li>Pétalos</li><li>Música</li><li>Cuenta regresiva en círculos</li></ul>
     <p class="pal"><i style="background:#C8B8E2"></i><i style="background:#B9BCC4"></i><i style="background:#3F3552"></i><span>Se adapta a tus colores</span></p>
@@ -166,11 +193,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="rosa-antigua" data-ev="xv" data-demo="../../demos/xv-valentina/" data-name="Rosa antigua" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABRosa%20antigua%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F1E3DE">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Rosa antigua">
-    <span class="phone"><img src="../../img/xv-valentina-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-valentina-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Rosa antigua</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre marfil con lacre rosa y pétalos. Romántica y delicada, para unos XV de ensueño.</p>
     <ul class="tags"><li>Sobre con lacre</li><li>Cuenta regresiva para rascar</li><li>Galería</li><li>Código de vestimenta</li></ul>
     <p class="pal"><i style="background:#B98A8F"></i><i style="background:#F3E6DC"></i><i style="background:#C9A96E"></i><span>Se adapta a tus colores</span></p>
@@ -179,11 +207,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="tiara" data-ev="xv" data-demo="../../demos/xv-tiara/" data-name="Tiara" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABTiara%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F4E3E4">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Tiara">
-    <span class="phone"><img src="../../img/xv-tiara-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-tiara-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Tiara</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Un joyero que se abre y deja ver su foto en un arco. Dulce y delicada.</p>
     <ul class="tags"><li>Joyero que se abre</li><li>Música</li><li>Cuenta regresiva animada</li><li>Boletos de misa y fiesta</li><li>Carrusel de fotos</li></ul>
     <p class="pal"><i style="background:#B07A8A"></i><i style="background:#FBF3F2"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -192,11 +221,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="gala" data-ev="xv" data-demo="../../demos/xv-gala/" data-name="Gala" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABGala%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#2B2530">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Gala">
-    <span class="phone"><img src="../../img/xv-gala-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-gala-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Gala</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Negro y dorado, con un lazo que se desata. Para unos XV de noche de gala.</p>
     <ul class="tags"><li>Lazo que se desata</li><li>Música</li><li>Cuenta regresiva en círculos</li><li>Programa</li><li>Galería</li></ul>
     <p class="pal"><i style="background:#141116"></i><i style="background:#D4AF6A"></i><i style="background:#F2EBDD"></i><span>Se adapta a tus colores</span></p>
@@ -205,11 +235,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-fucsia" data-ev="xv" data-demo="../../demos/xv-fucsia/" data-name="Fucsia" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABFucsia%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#FBE1EA">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Fucsia">
-    <span class="phone"><img src="../../img/xv-fucsia-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-fucsia-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Fucsia</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre fucsia con corona dorada. Al abrirlo llueven corazones y aparece la quinceañera.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#C2185B"></i><i style="background:#FFF5F8"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -218,11 +249,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-azul-rey" data-ev="xv" data-demo="../../demos/xv-azul-rey/" data-name="Azul rey" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABAzul%20rey%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#E3E9F8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Azul rey">
-    <span class="phone"><img src="../../img/xv-azul-rey-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-azul-rey-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Azul rey</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre azul rey con forro plateado. La corona se parte en dos y todo brilla.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#1F45A8"></i><i style="background:#F5F7FD"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -231,11 +263,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-rose-gold" data-ev="xv" data-demo="../../demos/xv-rose-gold/" data-name="Rose gold" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABRose%20gold%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F6E4DF">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Rose gold">
-    <span class="phone"><img src="../../img/xv-rose-gold-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-rose-gold-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Rose gold</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre metalizado rose gold con perlas. Brilla al abrirse y la portada aparece en un círculo dorado.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#B06B60"></i><i style="background:#FDF6F4"></i><i style="background:#C99A8E"></i><span>Se adapta a tus colores</span></p>
@@ -244,11 +277,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-dorado" data-ev="xv" data-demo="../../demos/xv-dorado/" data-name="Dorado y mariposas" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABDorado%20y%20mariposas%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F3ECDC">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Dorado y mariposas">
-    <span class="phone"><img src="../../img/xv-dorado-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-dorado-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Dorado y mariposas</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre dorado con lacre perlado. Al partirse el lacre salen mariposas doradas volando.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#A9843A"></i><i style="background:#FCFAF4"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -257,11 +291,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-rojo" data-ev="xv" data-demo="../../demos/xv-rojo/" data-name="Rojo pasión" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABRojo%20pasi%C3%B3n%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F6E0DF">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Rojo pasión">
-    <span class="phone"><img src="../../img/xv-rojo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-rojo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Rojo pasión</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre rojo con corona dorada y forro de oro. El lacre se parte y caen pétalos de rosa roja.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#A3172B"></i><i style="background:#FDF6F5"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -270,11 +305,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-celeste" data-ev="xv" data-demo="../../demos/xv-celeste/" data-name="Celeste" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABCeleste%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#E2EDF8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Celeste">
-    <span class="phone"><img src="../../img/xv-celeste-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-celeste-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Celeste</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre azul cielo sobre tul con corona plateada. Al abrirse vuelan mariposas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#4F7FB3"></i><i style="background:#F5F9FD"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -283,11 +319,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-negro-oro" data-ev="xv" data-demo="../../demos/xv-negro-oro/" data-name="Noche de gala" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABNoche%20de%20gala%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#2A2724">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Noche de gala">
-    <span class="phone"><img src="../../img/xv-negro-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-negro-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Noche de gala</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre negro con filo dorado sobre terciopelo. El lacre se parte y estalla confeti dorado.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#D4AF62"></i><i style="background:#F2EBDD"></i><i style="background:#D4AF62"></i><span>Se adapta a tus colores</span></p>
@@ -296,11 +333,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-tiffany" data-ev="xv" data-demo="../../demos/xv-tiffany/" data-name="Tiffany" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABTiffany%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#DDF2EF">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Tiffany">
-    <span class="phone"><img src="../../img/xv-tiffany-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-tiffany-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Tiffany</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre turquesa Tiffany con lacre blanco y perlas. Al abrirse caen perlas brillantes.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#1F8C80"></i><i style="background:#F4FBFA"></i><i style="background:#9ED9D0"></i><span>Se adapta a tus colores</span></p>
@@ -309,11 +347,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-morado" data-ev="xv" data-demo="../../demos/xv-morado/" data-name="Morado real" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMorado%20real%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#EFE3F5">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Morado real">
-    <span class="phone"><img src="../../img/xv-morado-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-morado-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Morado real</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre morado con corona plateada sobre satén lila. Pétalos de orquídea al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#6A2C8C"></i><i style="background:#FAF6FC"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -322,11 +361,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-esmeralda" data-ev="xv" data-demo="../../demos/xv-esmeralda/" data-name="Esmeralda real" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABEsmeralda%20real%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#E2ECE5">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Esmeralda real">
-    <span class="phone"><img src="../../img/xv-esmeralda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-esmeralda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Esmeralda real</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde esmeralda con corona dorada. Lluvia de estrellas doradas al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#1F5A43"></i><i style="background:#F6F8F5"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -335,11 +375,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-lila-pastel" data-ev="xv" data-demo="../../demos/xv-lila-pastel/" data-name="Lila pastel" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABLila%20pastel%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#EEE7F7">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Lila pastel">
-    <span class="phone"><img src="../../img/xv-lila-pastel-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-lila-pastel-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Lila pastel</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre lila con corona plateada sobre satén. Al abrirse vuelan mariposas lilas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#7F60B4"></i><i style="background:#FAF7FD"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -348,11 +389,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-rosa-palo" data-ev="xv" data-demo="../../demos/xv-rosa-palo/" data-name="Rosa palo y perlas" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABRosa%20palo%20y%20perlas%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F8E5E8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Rosa palo y perlas">
-    <span class="phone"><img src="../../img/xv-rosa-palo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-rosa-palo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Rosa palo y perlas</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre rosa palo con corona dorada y collar de perlas. Llueven perlas al abrirlo.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#B46F7E"></i><i style="background:#FEF7F8"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -361,11 +403,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-champan" data-ev="xv" data-demo="../../demos/xv-champan/" data-name="Champán dorado" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABChamp%C3%A1n%20dorado%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F1E9DD">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Champán dorado">
-    <span class="phone"><img src="../../img/xv-champan-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-champan-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Champán dorado</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre champán con filo y forro dorado. El lacre se parte y caen estrellas doradas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#9C7E50"></i><i style="background:#FBF8F3"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -374,11 +417,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-durazno" data-ev="xv" data-demo="../../demos/xv-durazno/" data-name="Durazno y rosas" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABDurazno%20y%20rosas%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#FBE6DC">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Durazno y rosas">
-    <span class="phone"><img src="../../img/xv-durazno-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-durazno-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Durazno y rosas</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre durazno con lacre rose gold y rosas. Pétalos suaves al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#C0694E"></i><i style="background:#FFF7F3"></i><i style="background:#C99A8E"></i><span>Se adapta a tus colores</span></p>
@@ -387,11 +431,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-coral" data-ev="xv" data-demo="../../demos/xv-coral/" data-name="Coral" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABCoral%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#FCE3DF">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Coral">
-    <span class="phone"><img src="../../img/xv-coral-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-coral-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Coral</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre coral con corona dorada. El lacre se parte y llueven corazones.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#C94E44"></i><i style="background:#FFF6F4"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -400,11 +445,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-plata" data-ev="xv" data-demo="../../demos/xv-plata/" data-name="Plata brillante" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABPlata%20brillante%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#EBECEF">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Plata brillante">
-    <span class="phone"><img src="../../img/xv-plata-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-plata-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Plata brillante</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre plateado metalizado con lacre perlado y cristales. Todo brilla al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#5F636C"></i><i style="background:#F7F7F9"></i><i style="background:#C9CBD1"></i><span>Se adapta a tus colores</span></p>
@@ -413,11 +459,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-vino" data-ev="xv" data-demo="../../demos/xv-vino/" data-name="Vino y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABVino%20y%20oro%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F2E3E3">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Vino y oro">
-    <span class="phone"><img src="../../img/xv-vino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-vino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Vino y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre vino sobre satén rosado con corona dorada. Pétalos de rosa al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#7A1F2B"></i><i style="background:#FBF5F4"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -426,11 +473,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-menta" data-ev="xv" data-demo="../../demos/xv-menta/" data-name="Menta" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMenta%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#DFF1E8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Menta">
-    <span class="phone"><img src="../../img/xv-menta-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-menta-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Menta</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde menta sobre tul con lacre blanco. Al partirse salen mariposas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#357A5D"></i><i style="background:#F4FAF7"></i><i style="background:#A9D9C2"></i><span>Se adapta a tus colores</span></p>
@@ -439,11 +487,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-azul-marino" data-ev="xv" data-demo="../../demos/xv-azul-marino/" data-name="Azul marino y plata" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABAzul%20marino%20y%20plata%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#E4E9F1">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Azul marino y plata">
-    <span class="phone"><img src="../../img/xv-azul-marino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-azul-marino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Azul marino y plata</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre azul marino con forro plateado y mariposas de plata. Elegante y moderno.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#22355B"></i><i style="background:#F5F7FA"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -452,11 +501,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="xv-blanco-rosa" data-ev="xv" data-demo="../../demos/xv-blanco-rosa/" data-name="Blanco y rosa" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABBlanco%20y%20rosa%C2%BB%20para%20mis%20XV%20a%C3%B1os" style="--t:#F9E8EB">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Blanco y rosa">
-    <span class="phone"><img src="../../img/xv-blanco-rosa-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/xv-blanco-rosa-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">XV años</p><h2>Blanco y rosa</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre blanco con filo dorado y lacre rosa. Pétalos rosados al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#B8687A"></i><i style="background:#FFF9F9"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -465,11 +515,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="azul" data-ev="boda" data-demo="../../demos/boda-azul/" data-name="Azul francés" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABAzul%20franc%C3%A9s%C2%BB%20para%20mi%20boda" style="--t:#E6ECF2">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Azul francés">
-    <span class="phone"><img src="../../img/boda-azul-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-azul-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Azul francés</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre de papel artesanal azul con lacre marfil. Se quita el sello, se abre la solapa y sube la tarjeta entre pétalos.</p>
     <ul class="tags"><li>Sobre real que se abre</li><li>Pétalos</li><li>Música</li><li>Cuenta regresiva</li><li>Fotos tipo polaroid</li></ul>
     <p class="pal"><i style="background:#6E8BA6"></i><i style="background:#F4F6F8"></i><i style="background:#FBF8F2"></i><span>Se adapta a tus colores</span></p>
@@ -478,11 +529,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="terracota" data-ev="boda" data-demo="../../demos/boda-terracota/" data-name="Terracota" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABTerracota%C2%BB%20para%20mi%20boda" style="--t:#EFE3D6">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Terracota">
-    <span class="phone"><img src="../../img/boda-terracota-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-terracota-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Terracota</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Papel hecho a mano color terracota con espiga seca. El lacre se parte en dos al tocarlo.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Sobre real que se abre</li><li>Música</li><li>Programa</li><li>Galería deslizable</li></ul>
     <p class="pal"><i style="background:#B5603B"></i><i style="background:#F3E6D3"></i><i style="background:#4A2E22"></i><span>Se adapta a tus colores</span></p>
@@ -491,11 +543,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="blanco-oro" data-ev="boda" data-demo="../../demos/boda-blanco-oro/" data-name="Blanco y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABBlanco%20y%20oro%C2%BB%20para%20mi%20boda" style="--t:#F2EEE6">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Blanco y oro">
-    <span class="phone"><img src="../../img/boda-blanco-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-blanco-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Blanco y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre blanco con filo dorado. La tarjeta sale del sobre y te lleva dentro de la invitación.</p>
     <ul class="tags"><li>Sobre real que se abre</li><li>Tarjeta que se agranda</li><li>Destellos dorados</li><li>Calendario</li><li>Carrusel de fotos</li></ul>
     <p class="pal"><i style="background:#FFFFFF"></i><i style="background:#B08D57"></i><i style="background:#2B2620"></i><span>Se adapta a tus colores</span></p>
@@ -504,11 +557,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="salvia" data-ev="boda" data-demo="../../demos/boda-camila-sebastian/" data-name="Salvia" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABSalvia%C2%BB%20para%20mi%20boda" style="--t:#E6E8DE">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Salvia">
-    <span class="phone"><img src="../../img/boda-camila-sebastian-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-camila-sebastian-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Salvia</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre de papel artesanal con lacre verde salvia y flores secas. Para bodas en jardín o hacienda.</p>
     <ul class="tags"><li>Sobre con lacre</li><li>Música</li><li>Rasca la fecha</li><li>Itinerario</li><li>Galería</li></ul>
     <p class="pal"><i style="background:#7F8C6E"></i><i style="background:#EEE9DD"></i><i style="background:#C9A96E"></i><span>Se adapta a tus colores</span></p>
@@ -517,11 +571,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="marfil" data-ev="boda" data-demo="../../demos/boda-marfil/" data-name="Marfil" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMarfil%C2%BB%20para%20mi%20boda" style="--t:#EFE6D8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Marfil">
-    <span class="phone"><img src="../../img/boda-marfil-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-marfil-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Marfil</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Un velo de tul que se abre con sus nombres. Clásica y romántica.</p>
     <ul class="tags"><li>Velo que se abre</li><li>Música</li><li>Cuenta regresiva</li><li>Programa</li><li>Fotos tipo polaroid</li></ul>
     <p class="pal"><i style="background:#F7F2EA"></i><i style="background:#A88B5C"></i><i style="background:#3E3329"></i><span>Se adapta a tus colores</span></p>
@@ -530,11 +585,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="editorial" data-ev="boda" data-demo="../../demos/boda-editorial/" data-name="Editorial" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABEditorial%C2%BB%20para%20mi%20boda" style="--t:#E9E6DE">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Editorial">
-    <span class="phone"><img src="../../img/boda-editorial-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-editorial-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Editorial</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Portada de revista y diseño de moda en blanco y negro. Para parejas modernas.</p>
     <ul class="tags"><li>Portada de revista</li><li>Música</li><li>Calendario con la fecha</li><li>Programa numerado</li><li>Galería deslizable</li></ul>
     <p class="pal"><i style="background:#141414"></i><i style="background:#F4F2ED"></i><i style="background:#5F6E4E"></i><span>Se adapta a tus colores</span></p>
@@ -543,11 +599,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-salvia-oro" data-ev="boda" data-demo="../../demos/boda-salvia-oro/" data-name="Salvia y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABSalvia%20y%20oro%C2%BB%20para%20mi%20boda" style="--t:#E7ECE2">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Salvia y oro">
-    <span class="phone"><img src="../../img/boda-salvia-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-salvia-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Salvia y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde salvia con lacre dorado de anillos. Al tocarlo, la solapa se abre y la tarjeta sube entre pétalos.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#6F8466"></i><i style="background:#F6F7F2"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -556,11 +613,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-champan" data-ev="boda" data-demo="../../demos/boda-champan/" data-name="Champán" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABChamp%C3%A1n%C2%BB%20para%20mi%20boda" style="--t:#F1E9DD">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Champán">
-    <span class="phone"><img src="../../img/boda-champan-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-champan-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Champán</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre champán con filo dorado y forro de oro. Se abre entre destellos y aparece la portada en arco.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#A88A5C"></i><i style="background:#FBF8F3"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -569,11 +627,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-vino" data-ev="boda" data-demo="../../demos/boda-vino/" data-name="Vino y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABVino%20y%20oro%C2%BB%20para%20mi%20boda" style="--t:#F2E3E3">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Vino y oro">
-    <span class="phone"><img src="../../img/boda-vino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-vino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Vino y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre color vino con lacre dorado que se parte en dos. Caen pétalos de rosa al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#7A1F2B"></i><i style="background:#FBF5F4"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -582,11 +641,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-azul-marino" data-ev="boda" data-demo="../../demos/boda-azul-marino/" data-name="Azul marino" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABAzul%20marino%C2%BB%20para%20mi%20boda" style="--t:#E4E9F1">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Azul marino">
-    <span class="phone"><img src="../../img/boda-azul-marino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-azul-marino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Azul marino</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre azul marino con forro dorado. El lacre se parte, brillan destellos dorados y caen pétalos blancos.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#22355B"></i><i style="background:#F5F7FA"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -595,11 +655,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-esmeralda" data-ev="boda" data-demo="../../demos/boda-esmeralda/" data-name="Esmeralda" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABEsmeralda%C2%BB%20para%20mi%20boda" style="--t:#E3ECE6">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Esmeralda">
-    <span class="phone"><img src="../../img/boda-esmeralda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-esmeralda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Esmeralda</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde esmeralda con lacre dorado. Al abrirse cae una lluvia de estrellas doradas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#1F5A43"></i><i style="background:#F6F8F5"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -608,11 +669,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-rosa-empolvado" data-ev="boda" data-demo="../../demos/boda-rosa-empolvado/" data-name="Rosa empolvado" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABRosa%20empolvado%C2%BB%20para%20mi%20boda" style="--t:#F7E6E8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Rosa empolvado">
-    <span class="phone"><img src="../../img/boda-rosa-empolvado-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-rosa-empolvado-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Rosa empolvado</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre rosa palo con lacre perlado. La tarjeta sube entre pétalos de peonía.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#B86F7E"></i><i style="background:#FDF7F7"></i><i style="background:#D9B9BF"></i><span>Se adapta a tus colores</span></p>
@@ -621,11 +683,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-negro-oro" data-ev="boda" data-demo="../../demos/boda-negro-oro/" data-name="Negro y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABNegro%20y%20oro%C2%BB%20para%20mi%20boda" style="--t:#2A2724">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Negro y oro">
-    <span class="phone"><img src="../../img/boda-negro-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-negro-oro-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Negro y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre negro con filo y forro dorado. El lacre se parte y estalla confeti dorado. Elegancia de gala.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#C9A45C"></i><i style="background:#F1E8D8"></i><i style="background:#C9A45C"></i><span>Se adapta a tus colores</span></p>
@@ -634,11 +697,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-lavanda" data-ev="boda" data-demo="../../demos/boda-lavanda/" data-name="Lavanda" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABLavanda%C2%BB%20para%20mi%20boda" style="--t:#ECE7F4">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Lavanda">
-    <span class="phone"><img src="../../img/boda-lavanda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-lavanda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Lavanda</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre lavanda con lacre plateado. La solapa se abre y caen pétalos lilas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#7E6BA8"></i><i style="background:#F8F6FB"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -647,11 +711,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-gris-perla" data-ev="boda" data-demo="../../demos/boda-gris-perla/" data-name="Gris perla" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABGris%20perla%C2%BB%20para%20mi%20boda" style="--t:#E9EAEC">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Gris perla">
-    <span class="phone"><img src="../../img/boda-gris-perla-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-gris-perla-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Gris perla</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre gris perla sobre mármol con lacre plateado que se parte. Minimalista y elegante.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#5F636B"></i><i style="background:#F7F7F8"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -660,11 +725,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-kraft" data-ev="boda" data-demo="../../demos/boda-kraft/" data-name="Kraft rústico" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABKraft%20r%C3%BAstico%C2%BB%20para%20mi%20boda" style="--t:#EEE3D4">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Kraft rústico">
-    <span class="phone"><img src="../../img/boda-kraft-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-kraft-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Kraft rústico</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Papel kraft hecho a mano con lacre vino y espigas. Ideal para bodas campestres y boho.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#8A5A3C"></i><i style="background:#F8F3EC"></i><i style="background:#8C2A33"></i><span>Se adapta a tus colores</span></p>
@@ -673,11 +739,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-malva" data-ev="boda" data-demo="../../demos/boda-malva/" data-name="Malva y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMalva%20y%20oro%C2%BB%20para%20mi%20boda" style="--t:#F1E4E5">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Malva y oro">
-    <span class="phone"><img src="../../img/boda-malva-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-malva-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Malva y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre malva con lacre dorado y rosas secas. Al abrirse caen pétalos rosados.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#8C5A63"></i><i style="background:#FBF6F6"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -686,11 +753,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-verde-oliva" data-ev="boda" data-demo="../../demos/boda-verde-oliva/" data-name="Verde oliva" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABVerde%20oliva%C2%BB%20para%20mi%20boda" style="--t:#E9EBDC">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Verde oliva">
-    <span class="phone"><img src="../../img/boda-verde-oliva-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-verde-oliva-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Verde oliva</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde oliva con forro y lacre dorado que se parte. Lluvia de estrellas doradas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#5E6B34"></i><i style="background:#F7F7F1"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -699,11 +767,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-durazno" data-ev="boda" data-demo="../../demos/boda-durazno/" data-name="Durazno" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABDurazno%C2%BB%20para%20mi%20boda" style="--t:#F8E6DD">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Durazno">
-    <span class="phone"><img src="../../img/boda-durazno-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-durazno-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Durazno</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre durazno con lacre perlado. La tarjeta sube entre pétalos de ranúnculo.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#B86F53"></i><i style="background:#FDF7F3"></i><i style="background:#E3BFAE"></i><span>Se adapta a tus colores</span></p>
@@ -712,11 +781,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-mostaza" data-ev="boda" data-demo="../../demos/boda-mostaza/" data-name="Mostaza y vino" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMostaza%20y%20vino%C2%BB%20para%20mi%20boda" style="--t:#F2E8D2">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Mostaza y vino">
-    <span class="phone"><img src="../../img/boda-mostaza-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-mostaza-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Mostaza y vino</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre mostaza con lacre color vino y espigas. Estilo otoñal y campestre.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#9A6C18"></i><i style="background:#FBF7EE"></i><i style="background:#8C2A33"></i><span>Se adapta a tus colores</span></p>
@@ -725,11 +795,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-chocolate" data-ev="boda" data-demo="../../demos/boda-chocolate/" data-name="Chocolate y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABChocolate%20y%20oro%C2%BB%20para%20mi%20boda" style="--t:#EEE3D7">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Chocolate y oro">
-    <span class="phone"><img src="../../img/boda-chocolate-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-chocolate-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Chocolate y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre chocolate con filo y forro dorado sobre travertino. Se abre entre destellos.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#5A3420"></i><i style="background:#FAF6F1"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -738,11 +809,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-azul-cielo" data-ev="boda" data-demo="../../demos/boda-azul-cielo/" data-name="Azul cielo" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABAzul%20cielo%C2%BB%20para%20mi%20boda" style="--t:#E3EEF7">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Azul cielo">
-    <span class="phone"><img src="../../img/boda-azul-cielo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-azul-cielo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Azul cielo</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre azul cielo con lacre plateado y hortensias. Pétalos blancos al abrirse.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#4C7AA6"></i><i style="background:#F6F9FC"></i><i style="background:#B9BCC4"></i><span>Se adapta a tus colores</span></p>
@@ -751,11 +823,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-blanco-salvia" data-ev="boda" data-demo="../../demos/boda-blanco-salvia/" data-name="Blanco y salvia" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABBlanco%20y%20salvia%C2%BB%20para%20mi%20boda" style="--t:#EDF0E8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Blanco y salvia">
-    <span class="phone"><img src="../../img/boda-blanco-salvia-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-blanco-salvia-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Blanco y salvia</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Papel blanco hecho a mano con lacre verde salvia y eucalipto. Natural y elegante.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#6F8466"></i><i style="background:#FAFAF7"></i><i style="background:#8FA27F"></i><span>Se adapta a tus colores</span></p>
@@ -764,11 +837,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-menta" data-ev="boda" data-demo="../../demos/boda-menta/" data-name="Menta y oro" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMenta%20y%20oro%C2%BB%20para%20mi%20boda" style="--t:#E1F0E7">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Menta y oro">
-    <span class="phone"><img src="../../img/boda-menta-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-menta-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Menta y oro</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde menta sobre mármol con lacre dorado y margaritas. Fresco y luminoso.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#3F7A5D"></i><i style="background:#F5FAF7"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -777,11 +851,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-coral" data-ev="boda" data-demo="../../demos/boda-coral/" data-name="Coral de playa" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABCoral%20de%20playa%C2%BB%20para%20mi%20boda" style="--t:#FBE4DA">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Coral de playa">
-    <span class="phone"><img src="../../img/boda-coral-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-coral-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Coral de playa</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Papel coral hecho a mano con lacre dorado y caracolas. Ideal para bodas en la playa.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#C4573F"></i><i style="background:#FFF7F3"></i><i style="background:#C8A15A"></i><span>Se adapta a tus colores</span></p>
@@ -790,11 +865,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="boda-plata" data-ev="boda" data-demo="../../demos/boda-plata/" data-name="Plata y perlas" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABPlata%20y%20perlas%C2%BB%20para%20mi%20boda" style="--t:#EBEBEE">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Plata y perlas">
-    <span class="phone"><img src="../../img/boda-plata-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/boda-plata-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>Plata y perlas</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre plateado brillante con lacre perlado. Al abrirse caen perlas.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Solapa en 3D</li><li>Luz y partículas</li><li>Música y sonidos</li><li>Rasca la fecha</li></ul>
     <p class="pal"><i style="background:#62656D"></i><i style="background:#F7F7F8"></i><i style="background:#C9CBD1"></i><span>Se adapta a tus colores</span></p>
@@ -803,11 +879,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="celeste" data-ev="bautizo" data-demo="../../demos/bautizo-celeste/" data-name="Celeste" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABCeleste%C2%BB%20para%20el%20bautizo" style="--t:#E7F0F8">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Celeste">
-    <span class="phone"><img src="../../img/bautizo-celeste-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/bautizo-celeste-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bautizo</p><h2>Celeste</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre celeste con lacre de paloma sobre algodón blanco. Delicado y luminoso.</p>
     <ul class="tags"><li>Sobre real que se abre</li><li>Lacre de paloma</li><li>Música</li><li>Cuenta regresiva</li><li>Fotos para deslizar</li></ul>
     <p class="pal"><i style="background:#A9C7E3"></i><i style="background:#FFFFFF"></i><i style="background:#34485C"></i><span>Se adapta a tus colores</span></p>
@@ -816,11 +893,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="pergamino" data-ev="bautizo" data-demo="../../demos/bautizo-pergamino/" data-name="Pergamino" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABPergamino%C2%BB%20para%20el%20bautizo" style="--t:#EADDC4">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Pergamino">
-    <span class="phone"><img src="../../img/bautizo-pergamino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/bautizo-pergamino-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bautizo</p><h2>Pergamino</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Un pergamino con lazo y lacre que se desenrolla y muestra su nombre.</p>
     <ul class="tags"><li>Pergamino que se desenrolla</li><li>Lacre que se quita</li><li>Música</li><li>Versículo</li><li>Calendario</li></ul>
     <p class="pal"><i style="background:#F3EAD8"></i><i style="background:#8C6A3B"></i><i style="background:#7E1E16"></i><span>Se adapta a tus colores</span></p>
@@ -829,11 +907,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="paloma" data-ev="bautizo" data-demo="../../demos/bautizo-emiliano/" data-name="Paloma" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABPaloma%C2%BB%20para%20el%20bautizo" style="--t:#F4EDE0">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Paloma">
-    <span class="phone"><img src="../../img/bautizo-emiliano-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/bautizo-emiliano-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bautizo</p><h2>Paloma</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Puertas de capilla que se abren al tocar la paloma dorada. Sobria y luminosa.</p>
     <ul class="tags"><li>Puertas que se abren</li><li>Música</li><li>Rasca la medalla</li><li>Código de vestimenta</li></ul>
     <p class="pal"><i style="background:#F6EFE2"></i><i style="background:#C9A96E"></i><i style="background:#4A4036"></i><span>Se adapta a tus colores</span></p>
@@ -842,11 +921,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="cielo" data-ev="bautizo" data-demo="../../demos/bautizo-cielo/" data-name="Cielo" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABCielo%C2%BB%20para%20el%20bautizo" style="--t:#E3EEF7">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Cielo">
-    <span class="phone"><img src="../../img/bautizo-cielo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/bautizo-cielo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Bautizo</p><h2>Cielo</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Nubes que se abren y una paloma dorada. Suave, en celeste y dorado.</p>
     <ul class="tags"><li>Nubes que se abren</li><li>Música</li><li>Cuenta regresiva</li><li>Fotos para deslizar</li></ul>
     <p class="pal"><i style="background:#BFD7EA"></i><i style="background:#F5F9FC"></i><i style="background:#C9A96E"></i><span>Se adapta a tus colores</span></p>
@@ -855,11 +935,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="menta" data-ev="baby" data-demo="../../demos/babyshower-menta/" data-name="Menta" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMenta%C2%BB%20para%20el%20baby%20shower" style="--t:#EBF1EA">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Menta">
-    <span class="phone"><img src="../../img/babyshower-menta-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/babyshower-menta-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Baby shower</p><h2>Menta</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde menta sobre una mantita tejida. La tarjeta sale y te lleva dentro, con confeti.</p>
     <ul class="tags"><li>Sobre real que se abre</li><li>Confeti</li><li>Tarjetas para descubrir</li><li>Música</li><li>Deja un deseo</li></ul>
     <p class="pal"><i style="background:#A7BFA5"></i><i style="background:#F3EBDD"></i><i style="background:#45524A"></i><span>Se adapta a tus colores</span></p>
@@ -868,11 +949,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="nube" data-ev="baby" data-demo="../../demos/babyshower-isabella/" data-name="Nube" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABNube%C2%BB%20para%20el%20baby%20shower" style="--t:#F5E9EE">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Nube">
-    <span class="phone"><img src="../../img/babyshower-isabella-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/babyshower-isabella-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Baby shower</p><h2>Nube</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Globo aerostático y osito en acuarela pastel. Tierna, para niña o niño.</p>
     <ul class="tags"><li>Globo animado</li><li>Música</li><li>Rasca la nube</li><li>Galería</li><li>Código de vestimenta</li></ul>
     <p class="pal"><i style="background:#F2C7CF"></i><i style="background:#C3D8E8"></i><i style="background:#F3E1A6"></i><span>Se adapta a tus colores</span></p>
@@ -881,11 +963,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="regalo" data-ev="baby" data-demo="../../demos/babyshower-regalo/" data-name="Sorpresa" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABSorpresa%C2%BB%20para%20el%20baby%20shower" style="--t:#FCE6EC">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Sorpresa">
-    <span class="phone"><img src="../../img/babyshower-regalo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/babyshower-regalo-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Baby shower</p><h2>Sorpresa</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Una caja de regalo que se abre con confeti. Alegre, en rosa y menta.</p>
     <ul class="tags"><li>Regalo que se abre</li><li>Confeti</li><li>Tarjetas para descubrir</li><li>Música</li><li>Cuenta regresiva</li></ul>
     <p class="pal"><i style="background:#F2B4C4"></i><i style="background:#A9D6C8"></i><i style="background:#FFF3C9"></i><span>Se adapta a tus colores</span></p>
@@ -894,11 +977,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="luna" data-ev="baby" data-demo="../../demos/babyshower-luna/" data-name="Luna" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABLuna%C2%BB%20para%20el%20baby%20shower" style="--t:#2E3A5C">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Luna">
-    <span class="phone"><img src="../../img/babyshower-luna-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/babyshower-luna-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Baby shower</p><h2>Luna</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Cielo de noche con estrellas y una luna que se enciende. Tierna y tranquila.</p>
     <ul class="tags"><li>Luna que se enciende</li><li>Música</li><li>Deja un deseo</li><li>Cuenta regresiva en círculos</li></ul>
     <p class="pal"><i style="background:#1F2A44"></i><i style="background:#C9A14E"></i><i style="background:#F7F2EC"></i><span>Se adapta a tus colores</span></p>
@@ -907,11 +991,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="esmeralda" data-ev="cumple" data-demo="../../demos/cumple-esmeralda/" data-name="Esmeralda" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABEsmeralda%C2%BB%20para%20mi%20cumplea%C3%B1os" style="--t:#22302A">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Esmeralda">
-    <span class="phone"><img src="../../img/cumple-esmeralda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/cumple-esmeralda-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Cumpleaños</p><h2>Esmeralda</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre verde esmeralda sobre mármol negro. El lacre dorado se parte y cae confeti.</p>
     <ul class="tags"><li>Lacre que se parte</li><li>Sobre real que se abre</li><li>Confeti dorado</li><li>Música</li><li>Fotos tipo polaroid</li></ul>
     <p class="pal"><i style="background:#1F5E44"></i><i style="background:#C9A24D"></i><i style="background:#141414"></i><span>Se adapta a tus colores</span></p>
@@ -920,11 +1005,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="noche" data-ev="cumple" data-demo="../../demos/cumple-noche/" data-name="Noche dorada" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABNoche%20dorada%C2%BB%20para%20mi%20cumplea%C3%B1os" style="--t:#1A2234">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Noche dorada">
-    <span class="phone"><img src="../../img/cumple-noche-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/cumple-noche-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Cumpleaños</p><h2>Noche dorada</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre negro con filo dorado y lacre «30» sobre terciopelo azul noche, con lluvia de confeti.</p>
     <ul class="tags"><li>Sobre real que se abre</li><li>Confeti dorado</li><li>Música</li><li>Cuenta regresiva en círculos</li><li>Galería</li></ul>
     <p class="pal"><i style="background:#141414"></i><i style="background:#D4AF6A"></i><i style="background:#1C2541"></i><span>Se adapta a tus colores</span></p>
@@ -933,11 +1019,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="brindis" data-ev="cumple" data-demo="../../demos/cumple-brindis/" data-name="Brindis" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABBrindis%C2%BB%20para%20mi%20cumplea%C3%B1os" style="--t:#2B2620">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Brindis">
-    <span class="phone"><img src="../../img/cumple-brindis-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/cumple-brindis-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Cumpleaños</p><h2>Brindis</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Una botella de champán que se descorcha de verdad al tocarla, con espuma y confeti dorado.</p>
     <ul class="tags"><li>Botella que se descorcha</li><li>Confeti dorado</li><li>Música</li><li>Cuenta regresiva animada</li><li>Fotos tipo polaroid</li></ul>
     <p class="pal"><i style="background:#1E1A16"></i><i style="background:#B8913F"></i><i style="background:#F7EFE2"></i><span>Se adapta a tus colores</span></p>
@@ -946,11 +1033,12 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </article>
 <article class="card" id="medianoche" data-ev="cumple" data-demo="../../demos/cumple-mariana/" data-name="Medianoche" data-wa="https://wa.me/584241646158?text=Hola%2C%20quiero%20la%20invitaci%C3%B3n%20web%20%C2%ABMedianoche%C2%BB%20para%20mi%20cumplea%C3%B1os" style="--t:#E5E1DA">
   <button class="shot" type="button" data-open aria-label="Abrir la demo del diseño Medianoche">
-    <span class="phone"><img src="../../img/cumple-mariana-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
+    <span class="ptag">27$</span><span class="phone"><img src="../../img/cumple-mariana-intro.webp" alt="" loading="lazy" decoding="async" width="600" height="1298"></span>
     <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Toca y ábrela</span>
   </button>
   <div class="info">
     <p class="ev">Cumpleaños</p><h2>Medianoche</h2>
+    <p class="cost"><b>27$</b><span>Invitación web completa</span></p>
     <p class="d">Sobre azul noche con lacre dorado. Elegante, para cumpleaños de adultos.</p>
     <ul class="tags"><li>Sobre con lacre</li><li>Música</li><li>Rasca la fecha</li><li>Itinerario</li><li>Galería</li></ul>
     <p class="pal"><i style="background:#1C2541"></i><i style="background:#C9A24D"></i><i style="background:#D8C3A5"></i><span>Se adapta a tus colores</span></p>
@@ -960,17 +1048,34 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </section>
 <section class="band dark" id="precio">
   <div class="wrap">
-    <h2 class="h2">Hecha a tu medida</h2>
-    <p class="sub">Eliges el diseño y nosotros hacemos todo.</p>
-    <div class="plan">
-      <div>
-        <h3>Invitación web</h3>
-        <p class="note">Esto incluye tu invitación</p>
-        <a class="btn gold" href="https://wa.me/584241646158?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20y%20quiero%20mi%20invitaci%C3%B3n%20web" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Pedir la mía</a>
-      </div>
-      <ul class="feat"><li>Tú no diseñas nada: nos mandas tus datos y 3 o 4 fotos</li><li>El sobre se abre al tocarlo</li><li>Música de fondo</li><li>Fecha para rascar</li><li>Tus colores, tus fotos y tus textos</li><li>Mapa con un toque, código de vestimenta y regalos</li><li>Tus invitados confirman por WhatsApp</li><li>Activa hasta 30 días después del evento</li><li>2 rondas de cambios</li><li>Se comparte con un enlace</li></ul>
+    <h2 class="h2">Precios claros, sin sorpresas</h2>
+    <p class="sub">Tú no diseñas nada: eliges, nos mandas tus datos y tus fotos, y te la entregamos lista para compartir.</p>
+    <div class="tiers">
+      <article class="tier">
+        <span class="tg">Catálogo</span>
+        <h3>Clásica</h3>
+        <p class="who">Eliges uno de los diseños de este catálogo</p>
+        <p class="price"><b>27$</b> <span>pago único</span></p>
+        <ul class="feat"><li>El sobre se abre al tocarlo</li><li>Música de fondo y fecha para rascar</li><li>Tus colores, tus fotos y tus textos</li><li>Mapa con un toque, código de vestimenta y regalos</li><li>Tus invitados confirman por WhatsApp</li><li>Activa hasta 30 días después del evento</li><li>2 rondas de cambios</li></ul>
+        <a class="btn gold" href="https://wa.me/584241646158?text=Hola%2C%20quiero%20una%20invitaci%C3%B3n%20Cl%C3%A1sica%20de%2027%24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Quiero la Clásica</a>
+      </article>
+      <article class="tier star">
+        <span class="tg">Nuevo · la estrella</span>
+        <h3>Apertura en video</h3>
+        <p class="who">Tu invitación empieza con una apertura de cine</p>
+        <p class="price"><b>37$</b> <span>pago único</span></p>
+        <ul class="feat"><li>Todo lo de la Clásica</li><li>Apertura en video: el sobre se abre como en una película</li><li>Nuevos diseños de boda y XV años en 5 colores</li><li>Con tus nombres y tu fecha en la apertura</li></ul>
+        <a class="btn plum" href="https://wa.me/584241646158?text=Hola%2C%20quiero%20una%20invitaci%C3%B3n%20con%20apertura%20en%20video%20de%2037%24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Quiero la de video</a>
+      </article>
+      <article class="tier lux">
+        <span class="tg">Edición exclusiva</span>
+        <h3>Personalizada</h3>
+        <p class="who">Hecha desde cero, solo para tu evento</p>
+        <p class="price"><b>84$</b> <span>a tasa BCV</span></p>
+        <ul class="feat"><li>Un diseño único que no está en ningún catálogo</li><li>Apertura hecha solo para ti</li><li>Tipografías y paleta creadas para tu evento</li><li>Música elegida a tu medida</li><li>Monograma con sus iniciales</li><li>3 rondas de cambios</li></ul>
+        <a class="btn gold" href="https://wa.me/584241646158?text=Hola%2C%20quiero%20una%20invitaci%C3%B3n%20personalizada%20de%2084%24" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Quiero la mía</a>
+      </article>
     </div>
-    <p class="lux">¿Quieres un diseño único, que no esté en el catálogo? <a href="https://wa.me/584241646158?text=Hola%2C%20quiero%20una%20invitaci%C3%B3n%20de%20dise%C3%B1o%20exclusivo" target="_blank" rel="noopener">Diseño exclusivo →</a></p>
   </div>
 </section>
 <section class="band">
@@ -986,7 +1091,7 @@ h1{font:500 clamp(40px,10vw,68px)/1.02 var(--serif);margin:10px 0 0;text-wrap:ba
 </section>
 </main>
 <footer class="foot"><span class="logo" aria-label="Invigala">Inv<span class="i">ı<i></i></span><b>gala</b></span><p>Pedidos por WhatsApp: +58 424-164-6158</p></footer>
-<div id="bar"><a class="btn gold" href="https://wa.me/584241646158?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20y%20quiero%20mi%20invitaci%C3%B3n%20web" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Pedir mi invitación</a></div>
+<div id="bar"><a class="btn gold" href="https://wa.me/584241646158?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20y%20quiero%20mi%20invitaci%C3%B3n%20web" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Pedir mi invitación · desde 27$</a></div>
 <div class="mv" id="mv" role="dialog" aria-modal="true" aria-labelledby="mvN" hidden>
   <div class="mvbar"><button class="x" id="mvX" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg>Catálogo</button><span class="nm" id="mvN"></span><a class="btn gold sm" id="mvGo" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>La quiero</a></div>
   <div class="mvbody"><div class="mvph"><img id="mvP" alt=""><span class="mvld"><i></i>Abriendo invitación…</span></div><iframe id="mvF" title="Demo de la invitación" allow="autoplay; fullscreen"></iframe></div>
@@ -997,7 +1102,8 @@ const BF=new Date('2026-12-08T00:00:00-04:00')>new Date();
 document.querySelectorAll('[data-bf]').forEach(el=>{if(!BF)el.hidden=true});
 document.querySelectorAll('[data-nbf]').forEach(el=>{if(BF)el.hidden=true});
 const chips=[...document.querySelectorAll('.chip')],cards=[...document.querySelectorAll('.card')];
-function filt(f){chips.forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===f));cards.forEach(c=>c.hidden=!(f==='all'||c.dataset.ev===f))}
+const vc=document.querySelector('.chip[data-f=video]');if(vc&&cards.some(c=>c.dataset.tier==='video'))vc.hidden=false;
+function filt(f){chips.forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===f));cards.forEach(c=>c.hidden=!(f==='all'||c.dataset.ev===f||(f==='video'&&c.dataset.tier==='video')))}
 chips.forEach(c=>c.addEventListener('click',()=>filt(c.dataset.f)));
 filt(document.body.dataset.f||'all');
 const mv=document.getElementById('mv'),fr=document.getElementById('mvF'),nm=document.getElementById('mvN'),go=document.getElementById('mvGo');
