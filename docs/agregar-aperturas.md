@@ -2,7 +2,7 @@
 
 Cada apertura nueva es una tarjeta más en el catálogo. Si la tarjeta lleva `data-tier="video"`:
 - muestra el precio **37$** en dorado,
-- aparece el filtro **«Apertura en video · 37$»** (se muestra solo cuando hay al menos una).
+- aparece el filtro **«Apertura cinematográfica · 37$»** (se muestra solo cuando hay al menos una).
 
 ## 1. Archivos de cada diseño
 
@@ -29,7 +29,7 @@ Rutas: en `sitio/catalogo/index.html` usa `../`; en las subcarpetas usa `../../`
   </button>
   <div class="info">
     <p class="ev">Bodas</p><h2>NOMBRE</h2>
-    <p class="cost"><b>37$</b><span>Apertura en video</span></p>
+    <p class="cost"><b>37$</b><span>Apertura cinematográfica</span></p>
     <p class="d">UNA FRASE: cómo se abre la apertura.</p>
     <ul class="tags"><li>Apertura en video</li><li>Música</li><li>Cuenta regresiva</li><li>Confirmación por WhatsApp</li></ul>
     <p class="pal"><i style="background:#COLOR1"></i><i style="background:#COLOR2"></i><i style="background:#COLOR3"></i><span>5 colores</span></p>
