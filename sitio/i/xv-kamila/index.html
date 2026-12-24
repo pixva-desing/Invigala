@@ -203,13 +203,17 @@ section>*:not(.flor){position:relative;z-index:1}
 /* ---------- vestimenta ---------- */
 .dc2{font:400 27px/1.2 var(--serif);margin-top:14px}
 .dc3{font:400 18px/1.4 var(--serif);color:var(--sub);margin-top:2px}
-.colores{display:flex;justify-content:center;gap:20px;margin-top:28px}
-.color{display:grid;justify-items:center;gap:10px}
-.color i{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff 0 5%,rgba(255,255,255,.35) 14%,transparent 34%),var(--c);box-shadow:inset -4px -5px 10px rgba(5,2,14,.4),0 0 14px var(--c),0 0 30px -4px var(--c);opacity:0}
-.color small{font:400 14px/1 var(--serif);opacity:0}
-.colores.on .color i{animation:salta .9s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--k) * .18s)}
-.colores.on .color small{animation:sube .6s ease both;animation-delay:calc(var(--k) * .18s + .4s)}
-@keyframes salta{0%{opacity:0;translate:0 60px;scale:.3}100%{opacity:1;translate:0 0;scale:1}}
+.accs{position:relative;width:320px;max-width:100%;height:236px;margin:22px auto 0}
+.ac{position:absolute;margin:0;opacity:0}
+.ac img{width:100%;height:auto;animation:flota 6s ease-in-out infinite}
+.ac figcaption{font:400 15px/1 var(--serif);margin-top:2px}
+.len{left:0;top:0;width:52%}.pul{left:0;top:112px;width:54%}.san{right:0;top:2px;width:43%}
+.len figcaption{margin-top:-4px}.pul figcaption,.san figcaption{margin-top:-2px}
+.pul img{animation-delay:-2s}.san img{animation-delay:-4s}
+@keyframes flota{50%{transform:translateY(-6px) rotate(1.6deg)}}
+.accs.on .ac{animation:llega 1.3s cubic-bezier(.22,1.2,.36,1) both}
+.accs.on .len{--x:-150px;--g:-50deg}.accs.on .pul{--x:-120px;--g:60deg;animation-delay:.22s}.accs.on .san{--x:150px;--g:40deg;animation-delay:.44s}
+@keyframes llega{0%{opacity:0;translate:var(--x) 30px;rotate:var(--g)}55%{opacity:1}100%{opacity:1;translate:0 0;rotate:0deg}}
 @keyframes sube{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
 
 /* ---------- regalos ---------- */
@@ -401,19 +405,18 @@ section{text-shadow:0 0 3px rgba(5,2,12,.9),0 0 16px #05020c,0 1px 4px #05020c}
   </section>
 
   <section class="vest">
-    <div class="flor cosa" data-f style="left:-84px;top:250px;width:150px;--r:-18deg"><div class="m"><div class="e"><img src="media/lirio.webp" alt=""></div></div></div>
+    <div class="flor cosa" data-f style="left:-92px;top:-20px;width:150px;--r:-18deg"><div class="m"><div class="e"><img src="media/lirio.webp" alt=""></div></div></div>
     <div class="flor cosa" data-f style="right:-78px;bottom:-84px;width:172px;--r:30deg;--r0:90deg"><div class="m"><div class="e"><img src="media/lirio.webp" alt=""></div></div></div>
     <p class="tit" data-r>¿Cómo ir vestidos?</p>
     <h2 class="tit2" data-r style="--d:.15s">Dress code</h2>
     <p class="multi" data-r style="--d:.3s">Colores vivos</p>
     <p class="dc3" data-r style="--d:.4s">(preferencia: neón)</p>
-    <div class="colores" id="colores">
-      <div class="color" style="--k:0;--c:#FF3DBE"><i></i><small>Fucsia</small></div>
-      <div class="color" style="--k:1;--c:#9B6BFF"><i></i><small>Violeta</small></div>
-      <div class="color" style="--k:2;--c:#45E6F2"><i></i><small>Cian</small></div>
-      <div class="color" style="--k:3;--c:#B9FF4D"><i></i><small>Lima</small></div>
+    <div class="accs" id="accs">
+      <figure class="ac len"><img src="media/acc-lentes.webp" alt="Lentes neón violeta"><figcaption>Lentes</figcaption></figure>
+      <figure class="ac pul"><img src="media/acc-pulseras.webp" alt="Pulseras neón de colores"><figcaption>Pulseras</figcaption></figure>
+      <figure class="ac san"><img src="media/acc-sandalias.webp" alt="Sandalias neón fucsia y lima"><figcaption>Sandalias</figcaption></figure>
     </div>
-    <p class="txt" data-r>Ropa fresca de verano en colores vivos.<br>¡Y no olvides tu <span class="c">traje de baño</span>!</p>
+    <p class="txt" data-r>Ponte tus <span class="r">accesorios neón</span> y ven a brillar.<br>¡Y no olvides tu <span class="c">traje de baño</span>!</p>
   </section>
 
   <section class="regalo">
@@ -531,7 +534,7 @@ $('#fEnviar').onclick=()=>{
 };
 
 /* ---------- apariciones por posición ---------- */
-const obs=[...document.querySelectorAll('[data-r],[data-f]'),$('#cal'),$('#colores'),$('#lluvia')];
+const obs=[...document.querySelectorAll('[data-r],[data-f]'),$('#cal'),$('#accs'),$('#lluvia')];
 let firmaHecha=false; const secs=[...document.querySelectorAll('section')];
 function revisa(){
   const H=innerHeight;
